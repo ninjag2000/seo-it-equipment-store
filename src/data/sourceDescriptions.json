@@ -1,0 +1,3258 @@
+[
+  {
+    "url": "https://www.elegoo.com/collections/3d-printing",
+    "status": 403,
+    "ok": false,
+    "title": "ELEGOO Centauri Carbon",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:06.952Z"
+  },
+  {
+    "url": "https://qidi3d.com/collections/3d-printers",
+    "status": 403,
+    "ok": false,
+    "title": "QIDI Q1 Pro",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:06.992Z"
+  },
+  {
+    "url": "https://www.snapmaker.com/snapmaker-u1",
+    "status": 200,
+    "ok": true,
+    "title": "Snapmaker Snapmaker U1",
+    "description": "Make multi-color 3D prints easy with U1. SnapSwap™ swaps in 5 seconds for 5X speed and 5X less waste, with Snapmaker Orca & app control. Buy on Snapmaker Store.",
+    "fetchedAt": "2026-05-22T00:38:06.998Z"
+  },
+  {
+    "url": "https://store.anycubic.com/collections/3d-printers",
+    "status": 403,
+    "ok": false,
+    "title": "Anycubic Photon Mono 4",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:07.082Z"
+  },
+  {
+    "url": "https://us.store.bambulab.com/collections/3d-printers",
+    "status": 200,
+    "ok": false,
+    "title": "Bambu Lab A1 Mini",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:07.145Z"
+  },
+  {
+    "url": "https://us.store.bambulab.com/products/p1s",
+    "status": 200,
+    "ok": true,
+    "title": "Bambu Lab Bambu Lab P1S",
+    "description": "Bambu Lab P1S is a fully enclosed 3D printer with fans and carbon filters for advanced filaments and odor reduction. Perfect for printing ABS and other high-temp filaments.",
+    "fetchedAt": "2026-05-22T00:38:07.259Z"
+  },
+  {
+    "url": "https://us.store.bambulab.com/products/A1",
+    "status": 200,
+    "ok": true,
+    "title": "Bambu Lab Bambu Lab A1 Combo",
+    "description": "Fully automated, Bambu Lab A1 with AMS lite shines as the best 3D printer for beginners, making multi-color 3d printing and multi-filament 3d printing accessible to EVERYONE!",
+    "fetchedAt": "2026-05-22T00:38:07.295Z"
+  },
+  {
+    "url": "https://us.store.bambulab.com/products/x1-carbon",
+    "status": 200,
+    "ok": true,
+    "title": "Bambu Lab Bambu Lab X1 Carbon",
+    "description": "Explore and shop a wide selection of state-of-the-art FDM 3D printers for all users. Beginner to pro, claim your creative toolkit now at Bambu Lab EU store!",
+    "fetchedAt": "2026-05-22T00:38:07.331Z"
+  },
+  {
+    "url": "https://www.rigolna.com/products/",
+    "status": 200,
+    "ok": false,
+    "title": "RIGOL DHO804",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:07.455Z"
+  },
+  {
+    "url": "https://blog.bambulab.com/xcellence-made-simple-bambu-lab-presents-the-x2d/",
+    "status": 200,
+    "ok": false,
+    "title": "Bambu Lab Bambu Lab X2D",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:07.457Z"
+  },
+  {
+    "url": "https://www.fluke.com/en-us/products",
+    "status": 200,
+    "ok": true,
+    "title": "Fluke Fluke 289",
+    "description": "View Fluke tools and products designed for industrial electronics installation, maintenance and service to precision measurement and quality control.",
+    "fetchedAt": "2026-05-22T00:38:07.526Z"
+  },
+  {
+    "url": "https://www.fluke.com/cs-cz/produkt/elektricke-testovani/digitalni-multimetry/fluke-179",
+    "status": 200,
+    "ok": false,
+    "title": "Fluke Fluke 179",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:07.556Z"
+  },
+  {
+    "url": "https://store.creality.com/collections/3d-printer",
+    "status": 404,
+    "ok": false,
+    "title": "Creality Ender-3 V3 SE",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:07.618Z"
+  },
+  {
+    "url": "https://ch.ecoflow.com/products/ecoflow-delta-pro-3-powerstation-4000-wh-eu-version",
+    "status": 403,
+    "ok": false,
+    "title": "EcoFlow DELTA Pro 3",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:07.645Z"
+  },
+  {
+    "url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-87v",
+    "status": 200,
+    "ok": true,
+    "title": "Fluke Fluke 87V",
+    "description": "Fluke 87V Industrial Multimeter delivers accurate frequency measurements on adjustable speed drives, captures intermittents as fast 250 µS",
+    "fetchedAt": "2026-05-22T00:38:07.694Z"
+  },
+  {
+    "url": "https://www.elegoo.com/en-gb/blogs/news/elegoo-unveils-saturn-4-ultra-16k-a-major-leap-in-accuracy-and-user-experience",
+    "status": 403,
+    "ok": false,
+    "title": "ELEGOO Saturn 4 Ultra 16K",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:07.711Z"
+  },
+  {
+    "url": "https://cdn1.bambulab.com/x1e/spec/X1E%20Spec%28EN%29.pdf",
+    "status": 200,
+    "ok": false,
+    "title": "Bambu Lab Bambu Lab X1E",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:07.735Z"
+  },
+  {
+    "url": "https://us.qidi3d.com/collections/3d-printers/products/plus4-3d-printer",
+    "status": 403,
+    "ok": false,
+    "title": "QIDI QIDI Plus4",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:07.804Z"
+  },
+  {
+    "url": "https://us.snapmaker.com/collections/3d-printers",
+    "status": 403,
+    "ok": false,
+    "title": "Snapmaker J1s",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:07.917Z"
+  },
+  {
+    "url": "https://www.prusa3d.com/product/prusa-core-one/",
+    "status": 200,
+    "ok": true,
+    "title": "Prusa Research Prusa CORE One+",
+    "description": "The CORE One+ is a fully enclosed CoreXY 3D printer with active temperature control designed for top print quality and speed . Easy to set up and made to last, this rugged machine is perfect for beginners and professionals alike. Designed and manufactured in the EU. Get the most out of your CORE One+ with the accessory-packed Ultimate Edition .",
+    "fetchedAt": "2026-05-22T00:38:08.210Z"
+  },
+  {
+    "url": "https://www.dji.com/power-1000",
+    "status": 200,
+    "ok": false,
+    "title": "DJI DJI Power 1000",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:08.406Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en/products/u7-pro",
+    "status": 200,
+    "ok": false,
+    "title": "Ubiquiti U7 Pro",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:08.538Z"
+  },
+  {
+    "url": "https://store.creality.com/products/creality-k2-plus-combo-3d-printer",
+    "status": 200,
+    "ok": true,
+    "title": "Creality Creality K2 Plus Combo",
+    "description": "Creality K2 Plus Combo 3D Printer offers 350*350*350mm build volume, multi-color printing, direct drive extruder, and state-of-the-art features for exce...",
+    "fetchedAt": "2026-05-22T00:38:08.575Z"
+  },
+  {
+    "url": "https://store.creality.com/de/products/k1c-3d-drucker",
+    "status": 200,
+    "ok": true,
+    "title": "Creality K1C",
+    "description": "Erleben Sie mit dem Creality K1C 3D-Drucker Geschwindigkeit und Präzision. Optimiert für Carbonfasermaterialien, bietet dieser Drucker eine Spitzenleist...",
+    "fetchedAt": "2026-05-22T00:38:08.656Z"
+  },
+  {
+    "url": "https://www.xtool.com/collections/machines",
+    "status": 403,
+    "ok": false,
+    "title": "xTool F1",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:08.671Z"
+  },
+  {
+    "url": "https://en.quick-global.com/proinfo/222.html",
+    "status": 200,
+    "ok": false,
+    "title": "QUICK QUICK 861DW",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:08.860Z"
+  },
+  {
+    "url": "https://www.rigolna.com/products/digital-oscilloscopes/MSO5000/MSO5074/products/",
+    "status": 200,
+    "ok": false,
+    "title": "RIGOL MSO5074",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:08.942Z"
+  },
+  {
+    "url": "https://www.xtool.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver",
+    "status": 403,
+    "ok": false,
+    "title": "xTool xTool F1 Ultra",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:08.958Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en/products/u7-pro-max",
+    "status": 200,
+    "ok": false,
+    "title": "Ubiquiti U7 Pro Max",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:09.019Z"
+  },
+  {
+    "url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/87v-max",
+    "status": 200,
+    "ok": true,
+    "title": "Fluke Fluke 87V MAX",
+    "description": "The Fluke 87V MAX multimeter contains all the trusted features of the popular 87V, plus IP67 Withstands drops up to 4-meters (13 feet) with industrial strength casing and holster and more.",
+    "fetchedAt": "2026-05-22T00:38:09.081Z"
+  },
+  {
+    "url": "https://www.snapmaker.com/snapmaker-artisan",
+    "status": 200,
+    "ok": true,
+    "title": "Snapmaker Snapmaker Artisan",
+    "description": "Snapmaker Artisan features Dual Extrusion 3D Printing, 40W/10W Laser Engraving & Cutting, 200W CNC Carving. With industrial-grade Linear Rails, a 400mm × 400mm × 400mm work area, and 7\" Touchscreen, Snapmaker Artisan can help you realize different advanced projects and truly turn your desktop into a workshop.",
+    "fetchedAt": "2026-05-22T00:38:09.133Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en/category/all-switching/products/usw-pro-24-poe",
+    "status": 200,
+    "ok": true,
+    "title": "Ubiquiti Switch Pro 24 PoE",
+    "description": "A 24-port, Layer 3 switch capable of high-power PoE++ output.",
+    "fetchedAt": "2026-05-22T00:38:09.193Z"
+  },
+  {
+    "url": "https://store.anycubic.com/products/kobra-s1-combo",
+    "status": 403,
+    "ok": false,
+    "title": "Anycubic Kobra S1 Combo",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:09.228Z"
+  },
+  {
+    "url": "https://formlabs.com/global/products/form-4-complete-package/",
+    "status": 200,
+    "ok": true,
+    "title": "Formlabs Form 4",
+    "description": "Form 4 is a blazing fast masked SLA 3D printer that combines an industry-leading materials library with a reliable, accurate print engine.",
+    "fetchedAt": "2026-05-22T00:38:09.237Z"
+  },
+  {
+    "url": "https://www.apc.com/ca/en/product/SRT3000XLI/apc-smartups-online-3kva-tower-230v-8x-c13%2B2x-c19-iec-outlets-smartslot-extended-runtime-w-o-rail-kit/",
+    "status": 200,
+    "ok": true,
+    "title": "APC by Schneider Electric SRT3000XLI",
+    "description": "Schneider Electric Canada. SRT3000XLI - APC Smart-UPS On-Line, 3kVA, Tower, 230V, 8x C13+2x C19 IEC outlets, SmartSlot, Extended runtime, W/O rail kit.",
+    "fetchedAt": "2026-05-22T00:38:09.254Z"
+  },
+  {
+    "url": "https://service.anker.com/article-description/Introduction-to-Anker-SOLIX-C1000?urlName=Introduction-to-Anker-SOLIX-C1000",
+    "status": 404,
+    "ok": false,
+    "title": "Anker SOLIX C1000",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:09.353Z"
+  },
+  {
+    "url": "https://www.dji.com/power-2000",
+    "status": 200,
+    "ok": true,
+    "title": "DJI DJI Power 2000",
+    "description": "The new DJI Power 2000 portable power station packs 2048Wh high capacity into a compact size. Its 3000W output powers most household appliances effortlessly. Recharge to 80% in just 45 minutes using AC power, or opt for solar and car recharging. Highly expandable, it can be extended up to 22,528 Wh, providing flexible power for home backup, road trips, RVs, film and TV production, and more. Featuring a board-level sub-nano coating for enhanced safety, it can also be controlled remotely using an app, ensuring power usage stays convenient.",
+    "fetchedAt": "2026-05-22T00:38:09.370Z"
+  },
+  {
+    "url": "https://ca.store.ui.com/ca/en/products/udm-pro-max",
+    "status": 200,
+    "ok": false,
+    "title": "Ubiquiti Dream Machine Pro Max",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:09.438Z"
+  },
+  {
+    "url": "https://www.ecoflow.com/us/delta-2-max-portable-power-station/",
+    "status": 200,
+    "ok": true,
+    "title": "EcoFlow DELTA 2 Max",
+    "description": "Ditch gas, go solar with 2400W of AC output. Recharge in +/- 60 mins with AC & Solar. DELTA 2 Max is quiet & fume/maintenance-free. Lifespan up to 10 years!",
+    "fetchedAt": "2026-05-22T00:38:09.515Z"
+  },
+  {
+    "url": "https://www.apc.com/us/en/product/SMT1500I",
+    "status": 200,
+    "ok": false,
+    "title": "APC by Schneider Electric SMT1500I",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:09.546Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en/category/cloud-gateways-compact/collections/cloud-gateway-max/products/ucg-max",
+    "status": 200,
+    "ok": true,
+    "title": "Ubiquiti Cloud Gateway Max",
+    "description": "Compact 2.5G Cloud Gateway with 30+ UniFi device / 300+ client support, 2.3 Gbps IPS routing, and selectable NVR storage.",
+    "fetchedAt": "2026-05-22T00:38:09.790Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en/category/all-cloud-keys-gateways/products/udm-pro",
+    "status": 200,
+    "ok": false,
+    "title": "Ubiquiti Dream Machine Pro",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:09.873Z"
+  },
+  {
+    "url": "https://www.rigolna.com/products/dc-power-loads/dp800/",
+    "status": 200,
+    "ok": false,
+    "title": "RIGOL DP832A",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:09.875Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en/products/usw-pro-max-16-poe",
+    "status": 200,
+    "ok": true,
+    "title": "Ubiquiti Switch Pro Max 16 PoE",
+    "description": "A 16-port, Layer 3 Etherlighting™ switch with 2.5 GbE, PoE++ output, and versatile mounting options.",
+    "fetchedAt": "2026-05-22T00:38:09.956Z"
+  },
+  {
+    "url": "https://www.xtool.com/products/xtool-s1-laser-cutter/",
+    "status": 403,
+    "ok": false,
+    "title": "xTool xTool S1",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:09.968Z"
+  },
+  {
+    "url": "https://ultimaker.com/3d-printers/",
+    "status": 200,
+    "ok": false,
+    "title": "UltiMaker S5",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:10.044Z"
+  },
+  {
+    "url": "https://us.ecoflow.com/collections/portable-power-stations/products/delta-3-plus-portable-power-station?variant=42123014996041",
+    "status": 403,
+    "ok": false,
+    "title": "EcoFlow DELTA 3 Plus",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:10.059Z"
+  },
+  {
+    "url": "https://www.prusa3d.com/en/product/original-prusa-xl-assembled-single-toolhead-3d-printer/",
+    "status": 200,
+    "ok": true,
+    "title": "Prusa Research Original Prusa XL",
+    "description": "The XL is the 2025 iteration of our large-format multi-material desktop 3D printer. Utilizing the lightning-fast toolchanger and up to five toolheads, the XL delivers top-quality multi-material prints faster than any other printer while producing little to no waste at all. Designed and built in the EU. Now with a 2026 price drop of up to $200!",
+    "fetchedAt": "2026-05-22T00:38:10.156Z"
+  },
+  {
+    "url": "https://formlabs.com/global/products/form-4l-complete-package/",
+    "status": 200,
+    "ok": true,
+    "title": "Formlabs Form 4L",
+    "description": "Form 4L is a blazing-fast large-format masked SLA resin 3D printer. Turn your biggest ideas into reality faster with an easy and reliable workflow.",
+    "fetchedAt": "2026-05-22T00:38:10.168Z"
+  },
+  {
+    "url": "https://www.jackery.com/products/explorer-1000-v2-series",
+    "status": 403,
+    "ok": false,
+    "title": "Jackery Explorer 1000 v2",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:10.259Z"
+  },
+  {
+    "url": "https://us.ecoflow.com/products/river-3-plus-portable-power-station?variant=41636514136137",
+    "status": 403,
+    "ok": false,
+    "title": "EcoFlow RIVER 3 Plus",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:10.349Z"
+  },
+  {
+    "url": "https://www.hakko.com/english/products/",
+    "status": 200,
+    "ok": false,
+    "title": "HAKKO FR-301",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:10.390Z"
+  },
+  {
+    "url": "https://formlabs.com/3d-printers/",
+    "status": 200,
+    "ok": false,
+    "title": "Formlabs Form Cure",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:10.392Z"
+  },
+  {
+    "url": "https://www.eaton.com/gb/en-gb/skuPage.9PX3000IRT2U.html",
+    "status": 200,
+    "ok": true,
+    "title": "Eaton 9PX3000IRT2U",
+    "description": "9PX3000IRT2U - Eaton 9PX UPS, 3000 VA, 3000 W, Input: C20, Outputs: (8) C13, (2) C19, Rack/tower, 2U",
+    "fetchedAt": "2026-05-22T00:38:10.674Z"
+  },
+  {
+    "url": "https://www.rigolna.com/products/rigol-digital-oscilloscopes/dho900/",
+    "status": 200,
+    "ok": false,
+    "title": "RIGOL DHO924",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:10.688Z"
+  },
+  {
+    "url": "https://store.creality.com/products/ender-3-v3-plus-3d-printer",
+    "status": 200,
+    "ok": true,
+    "title": "Creality Ender-3 V3 Plus",
+    "description": "Experience the Ender-3 V3 Plus 3D Printer with a 300*300*330mm build volume. Dual motors, CoreXZ tech, clog-free extruder, and quick-swap nozzle for top...",
+    "fetchedAt": "2026-05-22T00:38:10.786Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en/products/unas-pro?variant=UNAS-Pro",
+    "status": 200,
+    "ok": false,
+    "title": "Ubiquiti UNAS Pro",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:10.932Z"
+  },
+  {
+    "url": "https://www.eaton.com/us/en-us/catalog/backup-power-ups-surge-it-power-distribution.html",
+    "status": 200,
+    "ok": false,
+    "title": "Eaton 9SX3000I",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:11.122Z"
+  },
+  {
+    "url": "https://www.jackery.com/collections/portable-power-stations",
+    "status": 403,
+    "ok": false,
+    "title": "Jackery Explorer 3000 Pro",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:11.221Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en/products/udr7",
+    "status": 200,
+    "ok": false,
+    "title": "Ubiquiti Dream Router 7",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:11.233Z"
+  },
+  {
+    "url": "https://www.flir.com/es-es/products/c5/",
+    "status": 200,
+    "ok": false,
+    "title": "FLIR FLIR C5",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:11.357Z"
+  },
+  {
+    "url": "https://www-objects.markforged.com/craft/3d_printers_detail/mark-two/F-PR-2027.pdf",
+    "status": 200,
+    "ok": false,
+    "title": "Markforged Mark Two",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:11.394Z"
+  },
+  {
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_brochures_and_datasheets/fact_sheet/3606_7230_32/fact_sheet_-_RTB_v200.pdf",
+    "status": 200,
+    "ok": false,
+    "title": "Rohde & Schwarz RTB2004",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:11.544Z"
+  },
+  {
+    "url": "https://store.creality.com/eu/products/halot-mage-s-14k-resin-3d-printer",
+    "status": 200,
+    "ok": true,
+    "title": "Creality HALOT-MAGE S 14K",
+    "description": "Experience ultra-precise resin printing with the Creality HALOT-MAGE S 14K. Featuring 14K resolution, high-speed Dynax+ printing, large build volume and...",
+    "fetchedAt": "2026-05-22T00:38:11.655Z"
+  },
+  {
+    "url": "https://uk.jackery.com/products/explorer-2000-plus-portable-power-station",
+    "status": 403,
+    "ok": false,
+    "title": "Jackery Explorer 2000 Plus",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:11.692Z"
+  },
+  {
+    "url": "https://www.hakko.com/english/products/hakko_fx951_set.html",
+    "status": 200,
+    "ok": false,
+    "title": "HAKKO FX-951",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:11.739Z"
+  },
+  {
+    "url": "https://www.bluettipower.com/products/ac200l-portable-power-station",
+    "status": 200,
+    "ok": true,
+    "title": "BLUETTI AC200L",
+    "description": "BLUETTI AC200L Portable Power Station | 2,400W,2,048Wh",
+    "fetchedAt": "2026-05-22T00:38:11.894Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en/products/unvr-pro",
+    "status": 200,
+    "ok": true,
+    "title": "Ubiquiti Network Video Recorder Pro",
+    "description": "A 2U-sized video recorder with (7) 2.5/3.5\" HDD bays that can provide up to 60 days of storage for (24) 4K cameras or (70) Full HD cameras.",
+    "fetchedAt": "2026-05-22T00:38:11.957Z"
+  },
+  {
+    "url": "https://www.prusa3d.com/product/original-prusa-mk4s/",
+    "status": 200,
+    "ok": true,
+    "title": "Prusa Research Original Prusa MK4S",
+    "description": "The MK4S is the 2025 iteration of our flagship 3D printing workhorse. Easy to set up and run, with top-class reliability and safety features, the MK4S delivers the highest quality 3D prints faster than ever. Designed and built in the EU. The Prusa CORE One assembled is now available.",
+    "fetchedAt": "2026-05-22T00:38:11.985Z"
+  },
+  {
+    "url": "https://www.raise3d.com/products/raise3d-pro3-hs/",
+    "status": 200,
+    "ok": true,
+    "title": "Raise3D Raise3D Pro3 HS",
+    "description": "The Raise3D Pro3 HS Series is a powerful professional-grade machine that builds upon the various performance improvements introduced on Raise3D’s flagship Pro3 Series. It improves on printing speed, production efficiency and reliability. Equipped with Hyper FFF® technology, the Pro3 HS Series can now provide leading high-speed printing for composite materials to meet even the most advanced requirements.",
+    "fetchedAt": "2026-05-22T00:38:12.091Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en/category/switching-enterprise/collections/enterprise-campus-24/products/ecs-24-poe?variant=ecs-24-poe",
+    "status": 404,
+    "ok": false,
+    "title": "Ubiquiti Enterprise Campus 24 PoE",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:12.185Z"
+  },
+  {
+    "url": "https://siglentna.com/product/spd3303x-e/",
+    "status": 200,
+    "ok": false,
+    "title": "SIGLENT SPD3303X-E",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:12.416Z"
+  },
+  {
+    "url": "https://rigolna.com/products/spectrum-analyzers/dsa800/dsa832E/",
+    "status": 200,
+    "ok": false,
+    "title": "RIGOL DSA832E",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:12.481Z"
+  },
+  {
+    "url": "https://store.creality.com/products/falcon2-pro-60w-pro-safe-laser-engraver-cutter",
+    "status": 403,
+    "ok": false,
+    "title": "Creality Falcon2 Pro 60W",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:12.493Z"
+  },
+  {
+    "url": "https://ultimaker.com/3d-printers/s-series/ultimaker-s7/",
+    "status": 200,
+    "ok": true,
+    "title": "UltiMaker UltiMaker S7",
+    "description": "Discover how UltiMaker S7 makes it easier to 3D print high-quality parts – thanks to its flexible build plate and integrated Air Manager.",
+    "fetchedAt": "2026-05-22T00:38:12.592Z"
+  },
+  {
+    "url": "https://www.jbctools.com/cd-2bqf-general-purposes-station-product-1832.html",
+    "status": 200,
+    "ok": false,
+    "title": "JBC CD-2BQF",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:12.599Z"
+  },
+  {
+    "url": "https://www.raise3d.com/products/",
+    "status": 200,
+    "ok": false,
+    "title": "Raise3D E2",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:12.650Z"
+  },
+  {
+    "url": "https://www.keysight.com/us/en/products.html",
+    "status": 403,
+    "ok": false,
+    "title": "Keysight 34461A",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:12.687Z"
+  },
+  {
+    "url": "https://siglentna.com/product/sds1104x-e-100-mhz/",
+    "status": 200,
+    "ok": true,
+    "title": "SIGLENT SDS1104X-E",
+    "description": "Buy SIGLENT’s SDS1104X-E (100 MHz) Super Phosphor Oscilloscope featuring SPO technology that provides excellent signal fidelity and performance.",
+    "fetchedAt": "2026-05-22T00:38:12.702Z"
+  },
+  {
+    "url": "https://siglentna.com/product/sdg1062x-plus/",
+    "status": 200,
+    "ok": true,
+    "title": "SIGLENT SDG1062X PLUS",
+    "description": "SIGLENT’s SDG1000X Plus series dual-channel function/arbitrary waveform generator, with a maximum bandwidth of 60MHz, has excellent sampling system indicators of 1GSa/s sampling rate and 16-bit vertical resolution.",
+    "fetchedAt": "2026-05-22T00:38:12.809Z"
+  },
+  {
+    "url": "https://www.hakko.com/english/products/hakko_fm206_option.html",
+    "status": 200,
+    "ok": false,
+    "title": "HAKKO FM-206",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:12.834Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en",
+    "status": 200,
+    "ok": false,
+    "title": "Ubiquiti Aggregation",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:12.945Z"
+  },
+  {
+    "url": "https://www.bluettipower.com/collections/portable-power-stations",
+    "status": 404,
+    "ok": false,
+    "title": "BLUETTI AC180",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:12.961Z"
+  },
+  {
+    "url": "https://en.quick-global.com/",
+    "status": 200,
+    "ok": false,
+    "title": "QUICK 2005",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:12.977Z"
+  },
+  {
+    "url": "https://www.weller-tools.com/us/en/industrial-soldering/products/soldering-stations/wxsmart-120v",
+    "status": 200,
+    "ok": true,
+    "title": "Weller WXsmart 120V",
+    "description": "Managing your complete soldering process, from tip to station, has never been easier and more productive with the first all-in-one WXsmart hand soldering platform. With the patented Total Process Control (TPC), the WXsmart offers maximum connectivity and traceability at the highest quality. The platform fully supports all IoT Standards. It is the first hand soldering station with cyber security to prevent costly downtimes. As the most connected, controlled and secured hand soldering solution in the world, WXsmart is connecting the future of soldering!",
+    "fetchedAt": "2026-05-22T00:38:13.045Z"
+  },
+  {
+    "url": "https://www.synology.com/en-us/products",
+    "status": 200,
+    "ok": false,
+    "title": "Synology BC500",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.164Z"
+  },
+  {
+    "url": "https://go.keysight.com/us/en/assets/7018-06411/data-sheets/5992-3484.pdf",
+    "status": 403,
+    "ok": false,
+    "title": "Keysight DSOX1204G",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.170Z"
+  },
+  {
+    "url": "https://www.apc.com/us/en/product-category/88974-uninterruptible-power-supply-ups/",
+    "status": 200,
+    "ok": false,
+    "title": "APC BR1500GI",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.267Z"
+  },
+  {
+    "url": "https://www.jbctools.com/",
+    "status": 200,
+    "ok": false,
+    "title": "JBC ALE-250",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.326Z"
+  },
+  {
+    "url": "https://us.ecoflow.com/collections/portable-power-stations",
+    "status": 403,
+    "ok": false,
+    "title": "EcoFlow DELTA 1300",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.366Z"
+  },
+  {
+    "url": "https://store.ui.com/us/en?category=cameras-nvrs",
+    "status": 200,
+    "ok": false,
+    "title": "Ubiquiti AI Bullet",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.369Z"
+  },
+  {
+    "url": "https://www.synology.com/en-us/products/DS1823xs%2B",
+    "status": 200,
+    "ok": false,
+    "title": "Synology DS1823xs+",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.405Z"
+  },
+  {
+    "url": "https://mikrotik.com/products",
+    "status": 200,
+    "ok": false,
+    "title": "MikroTik Audience",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.528Z"
+  },
+  {
+    "url": "https://www.revopoint3d.com/collections/3d-scanners",
+    "status": 403,
+    "ok": false,
+    "title": "Revopoint INSPIRE",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.620Z"
+  },
+  {
+    "url": "https://www.metcal.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Metcal BVX-250",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.629Z"
+  },
+  {
+    "url": "https://formlabs.com/3d-printers/fuse-1/",
+    "status": 200,
+    "ok": true,
+    "title": "Formlabs Fuse 1+ 30W",
+    "description": "The Fuse 1+ 30W is the #1 best-selling SLS 3D printer worldwide. Bring industrial powder 3D printing to your workshop — end-use nylon and TPU parts.",
+    "fetchedAt": "2026-05-22T00:38:13.634Z"
+  },
+  {
+    "url": "https://nas.ugreen.com/pages/ugreen-nasync-series",
+    "status": 403,
+    "ok": false,
+    "title": "UGREEN NASync DH2300",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.713Z"
+  },
+  {
+    "url": "https://www.rohde-schwarz.com/us/products/test-and-measurement_63443.html",
+    "status": 404,
+    "ok": false,
+    "title": "Rohde & Schwarz FPC1500",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.787Z"
+  },
+  {
+    "url": "https://us.store.flsun3d.com/collections/all",
+    "status": 403,
+    "ok": false,
+    "title": "FLSUN S1",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.809Z"
+  },
+  {
+    "url": "https://www.synology.com/products/RS1221%2B?lang=en-global",
+    "status": 200,
+    "ok": false,
+    "title": "Synology RackStation RS1221+",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:13.883Z"
+  },
+  {
+    "url": "https://store.metcal.com/en-us/shop/soldering-desoldering/soldering-desoldering-systems/cv-series/CV-5210",
+    "status": 200,
+    "ok": true,
+    "title": "Metcal CV-5210",
+    "description": "Buy METCAL CV-5210, CV Series, from EN-US Shop.",
+    "fetchedAt": "2026-05-22T00:38:13.891Z"
+  },
+  {
+    "url": "https://siglentna.com/products/",
+    "status": 200,
+    "ok": false,
+    "title": "SIGLENT SDG1032X Plus",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.028Z"
+  },
+  {
+    "url": "https://siglentna.com/product/sdm3045x/",
+    "status": 200,
+    "ok": false,
+    "title": "SIGLENT SDM3045X",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.095Z"
+  },
+  {
+    "url": "https://www.einscan.com/products/",
+    "status": 403,
+    "ok": false,
+    "title": "SHINING 3D EinScan HX",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.146Z"
+  },
+  {
+    "url": "https://www.weller-tools.com/us/en/industrial-soldering",
+    "status": 200,
+    "ok": false,
+    "title": "Weller Smart Tweezers",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.148Z"
+  },
+  {
+    "url": "https://www.sovol3d.com/collections/3d-printer",
+    "status": 403,
+    "ok": false,
+    "title": "Sovol SV06 ACE",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.187Z"
+  },
+  {
+    "url": "https://siglentna.com/product/ssa3021x-plus/",
+    "status": 200,
+    "ok": true,
+    "title": "SIGLENT SSA3021X Plus",
+    "description": "Siglent&#039;s SSA3000X family of spectrum analyzers offer a frequency range of 9 KHz to 2.1 GHz / 3.2 GHz/7.5 GHz. The Plus family adds features such as 10.1 inch Multi-Touch screen display, mouse and keyboard control. A web browser-based software control via LAN is also included. With their lightweight, small size, and friendly user interface, the SSA3000 Pluses present a bright easy to read display, powerful and reliable automatic measurements, and plenty of impressive features. Applications are many but include research and development, education, production, maintenance, and many more.",
+    "fetchedAt": "2026-05-22T00:38:14.279Z"
+  },
+  {
+    "url": "https://www.qnap.com/en/product/",
+    "status": 202,
+    "ok": false,
+    "title": "QNAP TBS-h574TX",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.319Z"
+  },
+  {
+    "url": "https://www.anker.com/collections/power-stations",
+    "status": 200,
+    "ok": true,
+    "title": "Anker SOLIX C300",
+    "description": "Explore Anker SOLIX portable power stations for home and outdoor backup. Stay powered during outages, emergencies, camping, and RV trips. Find the right fi",
+    "fetchedAt": "2026-05-22T00:38:14.326Z"
+  },
+  {
+    "url": "https://www.testo.com/en-US/products",
+    "status": 429,
+    "ok": false,
+    "title": "Testo testo 300 Longlife",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.344Z"
+  },
+  {
+    "url": "https://www.flir.com/browse/professional-tools/",
+    "status": 200,
+    "ok": false,
+    "title": "FLIR C3-X",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.508Z"
+  },
+  {
+    "url": "https://www.dji.com/products/electricity",
+    "status": 404,
+    "ok": false,
+    "title": "DJI Power 1.8kW Solar/Car Super Fast Charger",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.853Z"
+  },
+  {
+    "url": "https://www.weller-tools.com/us/en/industrial-soldering/products/soldering-stations/we1010na",
+    "status": 200,
+    "ok": false,
+    "title": "Weller WE1010NA",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.902Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/shop/servers-storage-and-networking/sf/poweredge-rack-servers",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies PowerEdge R760",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.903Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/servers/proliant-ml-servers.html",
+    "status": 404,
+    "ok": false,
+    "title": "HPE ProLiant ML350 Gen11",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.931Z"
+  },
+  {
+    "url": "https://www.weller-tools.com/us/en/industrial-soldering/products/soldering-stations/wt1010",
+    "status": 200,
+    "ok": false,
+    "title": "Weller WT1010",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:14.957Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/shop/servers-storage-and-networking/sf/poweredge-tower-servers",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies PowerEdge T560",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:15.148Z"
+  },
+  {
+    "url": "https://www.supermicro.com/en/products/storage",
+    "status": 200,
+    "ok": false,
+    "title": "Supermicro SuperServer SSG-540P-E1CTR45H",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:15.264Z"
+  },
+  {
+    "url": "https://www.supermicro.com/en/products/rackmount",
+    "status": 200,
+    "ok": false,
+    "title": "Supermicro SuperServer SYS-221H-TNR",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:15.265Z"
+  },
+  {
+    "url": "https://www.supermicro.com/en/products/gpu",
+    "status": 200,
+    "ok": false,
+    "title": "Supermicro SuperServer AS-4125GS-TNRT",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:15.266Z"
+  },
+  {
+    "url": "https://www.qnap.com/en-us/product/ts-h3087xu-rp",
+    "status": 202,
+    "ok": false,
+    "title": "QNAP TS-h3087XU-RP",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:15.304Z"
+  },
+  {
+    "url": "https://www.synology.com/en-us/products/RS3621xs+",
+    "status": 200,
+    "ok": false,
+    "title": "Synology RackStation RS3621xs+",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:15.376Z"
+  },
+  {
+    "url": "https://www.gigabyte.com/Enterprise/Rack-Server",
+    "status": 200,
+    "ok": false,
+    "title": "GIGABYTE R283-ZK0",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:15.491Z"
+  },
+  {
+    "url": "https://www.gigabyte.com/Enterprise/GPU-Server",
+    "status": 200,
+    "ok": false,
+    "title": "GIGABYTE G293-S45",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:15.494Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/h100/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA H100 PCIe",
+    "description": "NVIDIA H100 GPU securely accelerates workloads from Enterprise to Exascale HPC and Trillion Parameter AI.",
+    "fetchedAt": "2026-05-22T00:38:15.610Z"
+  },
+  {
+    "url": "https://store.creality.com/collections/3d-scanner",
+    "status": 200,
+    "ok": true,
+    "title": "Creality CR-Scan Ferret",
+    "description": "Creality’s 3D scanners, from the RaptorX to Ferret series, offer precision and versatility. Scan objects with ease and bring your ideas to life with cut...",
+    "fetchedAt": "2026-05-22T00:38:15.631Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/servers/proliant-dl-servers.html",
+    "status": 200,
+    "ok": true,
+    "title": "HPE ProLiant DL380 Gen11",
+    "description": "Power your hybrid world with next-gen HPE ProLiant Compute servers: secure, AI-driven, and energy-efficient solutions designed to drive innovation from edge to cloud.",
+    "fetchedAt": "2026-05-22T00:38:15.668Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/h200/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA H200",
+    "description": "The NVIDIA H200’s larger and faster memory fuels the acceleration of generative AI and LLMs while advancing scientific computing for HPC workloads.",
+    "fetchedAt": "2026-05-22T00:38:15.693Z"
+  },
+  {
+    "url": "https://www.lenovo.com/us/en/servers-storage/servers/racks/",
+    "status": 200,
+    "ok": false,
+    "title": "Lenovo ThinkSystem SR650 V3",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:15.695Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/l40s/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA L40S",
+    "description": "The NVIDIA L40S GPU is built to power the next generation of data center workloads—from generative AI and large language model (LLM) inference.",
+    "fetchedAt": "2026-05-22T00:38:15.696Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/",
+    "status": 200,
+    "ok": false,
+    "title": "NVIDIA GB300 NVL72",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:15.771Z"
+  },
+  {
+    "url": "https://www.broadcom.com/products/storage/raid-controllers",
+    "status": 200,
+    "ok": false,
+    "title": "Broadcom MegaRAID 9560-16i",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:15.792Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/gb200-nvl72/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA GB200 NVL72",
+    "description": "The NVIDIA GB200 NVL72 delivers 30X faster real-time large language model (LLM) inference, supercharges AI training, and delivers breakthrough performance.",
+    "fetchedAt": "2026-05-22T00:38:15.796Z"
+  },
+  {
+    "url": "https://www.intel.com/content/www/us/en/products/details/processors/xeon.html",
+    "status": 200,
+    "ok": true,
+    "title": "Intel Xeon 8592+",
+    "description": "Find the latest list of Intel® Xeon® processors, plus specifications, benchmarks, features, Intel® technology, reviews, pricing, and where to buy.",
+    "fetchedAt": "2026-05-22T00:38:15.831Z"
+  },
+  {
+    "url": "https://www.amd.com/en/products/processors/server/epyc.html",
+    "status": 200,
+    "ok": true,
+    "title": "AMD EPYC 9654",
+    "description": "AMD EPYC™ Server Processors let you accelerate time-to-value across a wide range of workloads and industries.",
+    "fetchedAt": "2026-05-22T00:38:15.898Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/compute/hpc/supercomputing/cray-xd-supercomputer.html",
+    "status": 404,
+    "ok": false,
+    "title": "HPE Cray XD670",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:16.301Z"
+  },
+  {
+    "url": "https://servers.asus.com/products/servers/gpu-servers",
+    "status": 200,
+    "ok": false,
+    "title": "ASUS ESC8000A-E12",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:16.401Z"
+  },
+  {
+    "url": "https://servers.asus.com/products/servers/rack-servers",
+    "status": 200,
+    "ok": false,
+    "title": "ASUS RS720A-E12",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:16.440Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/networking/ethernet-adapters/",
+    "status": 200,
+    "ok": false,
+    "title": "NVIDIA Networking ConnectX-6 Dx",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:16.539Z"
+  },
+  {
+    "url": "https://www.amd.com/en/products/accelerators/instinct.html",
+    "status": 200,
+    "ok": true,
+    "title": "AMD Instinct MI300X",
+    "description": "AMD Instinct GPU accelerators, built on AMD CDNA™ 3 architecture, offers Matrix Core Technologies and support for a broad range of precision capabilities.",
+    "fetchedAt": "2026-05-22T00:38:16.559Z"
+  },
+  {
+    "url": "https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html",
+    "status": 200,
+    "ok": true,
+    "title": "Intel Gaudi 3",
+    "description": "Intel® Gaudi® AI accelerators and Intel® Gaudi® software are designed to bring a new level of compute advantages and choice to data center training and inference.",
+    "fetchedAt": "2026-05-22T00:38:16.602Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/networking/ethernet-switching/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA Networking Spectrum-X SN5600",
+    "description": "NVIDIA combines the benefits of NVIDIA Spectrum switches, based on industry-leading application-specific integrated circuit (ASIC) technology.",
+    "fetchedAt": "2026-05-22T00:38:16.653Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/shop/servers-storage-and-networking/sf/poweredge-xe-servers",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies PowerEdge XE9680",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:16.673Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/hgx/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA HGX B200",
+    "description": "NVIDIA HGX enables advanced AI and HPC workloads in every data center.",
+    "fetchedAt": "2026-05-22T00:38:16.689Z"
+  },
+  {
+    "url": "https://www.broadcom.com/products/ethernet-connectivity/switching/strataxgs",
+    "status": 200,
+    "ok": true,
+    "title": "Broadcom Tomahawk 5 Switch ASIC",
+    "description": "The StrataXGS product line offers the most highly integrated, highest-bandwidth switching solutions available in the market",
+    "fetchedAt": "2026-05-22T00:38:16.704Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/dgx-b200/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA DGX B200",
+    "description": "NVIDIA DGX B200 is an unified AI platform for develop-to-deploy pipelines for businesses of any size at any stage in their AI journey.",
+    "fetchedAt": "2026-05-22T00:38:16.727Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/dgx-superpod/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA DGX SuperPOD with DGX GB200",
+    "description": "DGX SuperPOD, with NVIDIA Blackwell-powered compute options, is a complete data center platform with integrated computing, storage, networking, and management for optimal performance.",
+    "fetchedAt": "2026-05-22T00:38:16.789Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/networking/",
+    "status": 200,
+    "ok": false,
+    "title": "NVIDIA Networking 800G OSFP Transceiver",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:16.803Z"
+  },
+  {
+    "url": "https://www.lenovo.com/us/en/servers-storage/servers/racks/thinksystem-sr680a-v3/",
+    "status": 200,
+    "ok": false,
+    "title": "Lenovo ThinkSystem SR680a V3",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:16.812Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+    "status": 200,
+    "ok": false,
+    "title": "NVIDIA Networking Quantum-2 QM9700",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:16.910Z"
+  },
+  {
+    "url": "https://www.cisco.com/site/us/en/products/networking/switches/data-center-switches/nexus-9000-series-switches/index.html",
+    "status": 404,
+    "ok": false,
+    "title": "Cisco Nexus 9364E-SG2",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:16.936Z"
+  },
+  {
+    "url": "https://www.juniper.net/us/en/products/switches/qfx-series.html",
+    "status": 200,
+    "ok": false,
+    "title": "Juniper QFX5240",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:17.136Z"
+  },
+  {
+    "url": "https://semiconductor.samsung.com/ssd/enterprise-ssd/",
+    "status": 200,
+    "ok": true,
+    "title": "Samsung PM1743 NVMe SSD",
+    "description": "Samsung Enterprise SSDs for high-capacity workloads deliver outstanding performance and vast capacity. Meet enterprise SSD products such as PM1743 and PM1653.",
+    "fetchedAt": "2026-05-22T00:38:17.301Z"
+  },
+  {
+    "url": "https://www.lumentum.com/en/products/datacom",
+    "status": 404,
+    "ok": false,
+    "title": "Lumentum 800G Optical Transceivers",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:17.485Z"
+  },
+  {
+    "url": "https://www.micron.com/products/storage/ssd/data-center-ssd",
+    "status": 200,
+    "ok": true,
+    "title": "Micron 9550 NVMe SSD",
+    "description": "Explore Micron's data center SSD solutions for high-performance enterprise storage and data processing - including the world’s fastest data center SSD.",
+    "fetchedAt": "2026-05-22T00:38:17.580Z"
+  },
+  {
+    "url": "https://www.seagate.com/products/enterprise-drives/exos-x/",
+    "status": 0,
+    "ok": false,
+    "title": "Seagate Exos X Mozaic 3+ 30TB",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:17.636Z"
+  },
+  {
+    "url": "https://business.kioxia.com/en-us/ssd/enterprise-ssd.html",
+    "status": 200,
+    "ok": true,
+    "title": "Kioxia CM9 Series NVMe SSD",
+    "description": "Enterprise SSDs that equipped KIOXIA original flash memory and controller offer high performance, reliability, data protection, which suitable for high-performance computing, server and storage systems",
+    "fetchedAt": "2026-05-22T00:38:17.671Z"
+  },
+  {
+    "url": "https://www.arista.com/en/products/7060x6-series",
+    "status": 200,
+    "ok": true,
+    "title": "Arista 7060X6 800G Switch",
+    "description": "Offering up to 51.2 Tbps throughput, Arista’s 7060X6 series delivers the highest density of 800G switching in a single chip platform optimized for AI leaf and spine clusters. Deterministic, low latency, line rate performance, proven layer 2 and",
+    "fetchedAt": "2026-05-22T00:38:17.708Z"
+  },
+  {
+    "url": "https://www.micron.com/products/memory/dram-modules/rdimm",
+    "status": 200,
+    "ok": true,
+    "title": "Micron 128GB DDR5 RDIMM",
+    "description": "RDIMM memory is designed for a variety of applications including enterprise servers, cloud, and data centers, delivering high-performance and stability. Discover Micron's RDIMM RAM today.",
+    "fetchedAt": "2026-05-22T00:38:17.760Z"
+  },
+  {
+    "url": "https://www.coherent.com/networking/datacenter-transceivers",
+    "status": 404,
+    "ok": false,
+    "title": "Coherent 800G Datacenter Transceivers",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:17.917Z"
+  },
+  {
+    "url": "https://www.westerndigital.com/products/internal-drives/data-center-drives",
+    "status": 200,
+    "ok": false,
+    "title": "Western Digital Ultrastar DC SN861",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:17.955Z"
+  },
+  {
+    "url": "https://semiconductor.samsung.com/dram/module/rdimm/",
+    "status": 200,
+    "ok": false,
+    "title": "Samsung 256GB DDR5 RDIMM",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:18.015Z"
+  },
+  {
+    "url": "https://www.se.com/us/en/work/solutions/for-business/data-centers-and-networks/",
+    "status": 200,
+    "ok": false,
+    "title": "Schneider Electric Motivair Coolant Distribution Unit",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:18.295Z"
+  },
+  {
+    "url": "https://www.rittal.com/com-en/products/PG0800ITINFRA1/PG1200ITINFRA1",
+    "status": 404,
+    "ok": false,
+    "title": "Rittal Liquid Cooling Package",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:18.508Z"
+  },
+  {
+    "url": "https://www.vertiv.com/en-us/products-catalog/thermal-management/liquid-cooling/",
+    "status": 404,
+    "ok": false,
+    "title": "Vertiv Liebert XDU Coolant Distribution Unit",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:18.743Z"
+  },
+  {
+    "url": "https://www.solidigm.com/products/data-center/d7.html",
+    "status": 200,
+    "ok": false,
+    "title": "Solidigm D7-P5810",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:18.770Z"
+  },
+  {
+    "url": "https://www.skhynix.com/products/dram/module/",
+    "status": 404,
+    "ok": false,
+    "title": "SK hynix DDR5 MCRDIMM",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:18.824Z"
+  },
+  {
+    "url": "https://www.eaton.com/us/en-us/catalog/backup-power-ups-surge-it-power-distribution/eaton-93pm-ups.html",
+    "status": 200,
+    "ok": true,
+    "title": "Eaton 93PM UPS",
+    "description": "The Eaton 93PM 208V UPS is the perfect three-phase power solution for modern data centers. Compatible with lithium-ion batteries for longer lifespan and space savings. Flexible deployment options reduce cooling costs. Enhance efficiency with integrated accessories for a complete, low-maintenance power solution.",
+    "fetchedAt": "2026-05-22T00:38:18.832Z"
+  },
+  {
+    "url": "https://www.solidigm.com/products/data-center/d5.html",
+    "status": 200,
+    "ok": false,
+    "title": "Solidigm D5-P5336 61.44TB",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:18.848Z"
+  },
+  {
+    "url": "https://www.se.com/us/en/product-range/63628-galaxy-vl/",
+    "status": 200,
+    "ok": true,
+    "title": "Schneider Electric Galaxy VL UPS",
+    "description": "Discover Schneider Electric range of products: PLCs, motor starters, drives, circuit breakers, switches, sockets, lighting, transformers, substations, UPS etc...",
+    "fetchedAt": "2026-05-22T00:38:18.909Z"
+  },
+  {
+    "url": "https://www.coolitsystems.com/",
+    "status": 200,
+    "ok": true,
+    "title": "CoolIT Systems CHx750 CDU",
+    "description": "Engineered for tomorrow’s workloads, CoolIT liquid cooling powers HPC, AI, and enterprise systems with efficient CDUs, cold plates and heat exchangers.",
+    "fetchedAt": "2026-05-22T00:38:18.969Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/dgx/",
+    "status": 404,
+    "ok": false,
+    "title": "NVIDIA DGX H200",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:19.089Z"
+  },
+  {
+    "url": "https://www.apc.com/us/en/product-range/61818-netshelter-rack-pdus/",
+    "status": 200,
+    "ok": true,
+    "title": "APC NetShelter Rack PDU Advanced",
+    "description": "Schneider Electric USA. Browse our products and documents for APC NetShelter Shelving & Mounting Accessories - Accessories to aid in the installation of rack mount IT equipment and to secure racks into position within an enclosure.",
+    "fetchedAt": "2026-05-22T00:38:19.249Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/products/workstations/dgx-station/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA DGX Station",
+    "description": "Accelerate AI development with NVIDIA DGX Station. Powered by Grace Blackwell, it delivers 20 petaFLOPS, 748GB memory, and supports trillion-parameter models locally.",
+    "fetchedAt": "2026-05-22T00:38:19.301Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/l4/",
+    "status": 200,
+    "ok": false,
+    "title": "NVIDIA L4 Tensor Core GPU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:19.384Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/a100/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA A100 80GB PCIe",
+    "description": "The NVIDIA A100 Tensor Core GPU powers the modern data center by accelerating AI and HPC at every scale.",
+    "fetchedAt": "2026-05-22T00:38:19.400Z"
+  },
+  {
+    "url": "https://docs.nvidia.com/dgx/dgxgb200-user-guide/dgxgb200-user-guide.pdf",
+    "status": 200,
+    "ok": false,
+    "title": "NVIDIA DGX GB200 Rack-Scale System",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:19.401Z"
+  },
+  {
+    "url": "https://docs.nvidia.com/dgx-systems/index.html",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA DGX B300",
+    "description": "System documentation for the DGX AI supercomputers that deliver world-class performance for large generative AI and mainstream AI workloads.",
+    "fetchedAt": "2026-05-22T00:38:19.428Z"
+  },
+  {
+    "url": "https://www.starlinepower.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Legrand Starline Track Busway",
+    "description": "Discover Starline Power: Leading innovative power distribution solutions for data centers, manufacturing, and other facilities.",
+    "fetchedAt": "2026-05-22T00:38:19.444Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "description": "Built on the NVIDIA Blackwell architecture, the NVIDIA RTX PRO 6000 delivers a powerful combination of AI and visual computing capabilities to accelerate enterprise data center workloads.",
+    "fetchedAt": "2026-05-22T00:38:19.480Z"
+  },
+  {
+    "url": "https://docs.nvidia.com/networking/display/nvidia-connectx-8-supernic-firmware-release-notes-v40-48-1000-february-2026-ga-release.pdf",
+    "status": 200,
+    "ok": false,
+    "title": "NVIDIA Networking ConnectX-8 SuperNIC",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:19.567Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/design-visualization/rtx-6000/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA RTX 6000 Ada Generation",
+    "description": "The NVIDIA RTX 6000 Ada Generation delivers the features, capabilities, and performance to meet the challenges of today’s professional workflows.",
+    "fetchedAt": "2026-05-22T00:38:19.630Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-in/data-center/products/rtx-pro-server/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+    "description": "NVIDIA RTX PRO Servers with Blackwell architecture accelerate AI factories, LLMs, industrial AI, and digital twins with breakthrough performance and energy efficiency.",
+    "fetchedAt": "2026-05-22T00:38:19.721Z"
+  },
+  {
+    "url": "https://www.vertiv.com/en-us/products-catalog/critical-power/uninterruptible-power-supplies-ups/",
+    "status": 200,
+    "ok": true,
+    "title": "Vertiv Liebert EXL S1 UPS",
+    "description": "Discover our wide range of UPS systems, designed to cover the needs of your critical facility and ensure secure, uninterrupted power. See the products!",
+    "fetchedAt": "2026-05-22T00:38:19.736Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/networking/products/data-processing-unit/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA Networking BlueField-3 DPU",
+    "description": "BlueField DPUs provide a secure and accelerated infrastructure for any workload, in any environment, from cloud to data center to edge.",
+    "fetchedAt": "2026-05-22T00:38:19.757Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/data-center/mgx/",
+    "status": 404,
+    "ok": false,
+    "title": "NVIDIA MGX Modular Server Platform",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:19.787Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/networking/spectrumx/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA Networking Spectrum SN5600",
+    "description": "Accelerate AI networking by 1.6× with NVIDIA Spectrum-X Ethernet. Train and scale massive AI workloads across data centers with high performance and efficiency.",
+    "fetchedAt": "2026-05-22T00:38:19.831Z"
+  },
+  {
+    "url": "https://www.cisco.com/site/us/en/products/computing/servers-unified-computing-systems/index.html",
+    "status": 200,
+    "ok": true,
+    "title": "Cisco UCS C885A M8",
+    "description": "Cisco UCS combines industry-standard servers, networking, and storage access into a single unified system. Find the best computing products for you.",
+    "fetchedAt": "2026-05-22T00:38:19.888Z"
+  },
+  {
+    "url": "https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/dell-ai-factory-with-nvidia-rtx-pro-6000-on-dell-poweredge-servers-datasheet.pdf",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies PowerEdge XE7740",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:19.890Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/shop/ipovw/poweredge-xe9680l",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies PowerEdge XE9680L",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:19.948Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/products/compute/hpe-proliant-compute.html",
+    "status": 200,
+    "ok": true,
+    "title": "HPE ProLiant Compute XD690",
+    "description": "Power your hybrid world with next-gen HPE ProLiant Compute servers: secure, AI-driven, and energy-efficient solutions designed to drive innovation from edge to cloud.",
+    "fetchedAt": "2026-05-22T00:38:20.050Z"
+  },
+  {
+    "url": "https://infohub.delltechnologies.com/en-us/p/breaking-the-performance-barrier-dell-poweredge-xe7745-xe7740-with-nvidia-rtx-pro-6000-blackwell/",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies PowerEdge XE7745",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:20.077Z"
+  },
+  {
+    "url": "https://www.nvidia.com/rtx-pro-6000/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "description": "The NVIDIA RTX PRO 6000 Blackwell Workstation Edition is the most powerful desktop GPU ever created, redefining performance and capability for professionals.",
+    "fetchedAt": "2026-05-22T00:38:20.078Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000-family/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "description": "NVIDIA RTX PRO 6000 Series accelerates the full spectrum of AI and creative workloads from agentic AI, physical AI to photorealistic rendering, 3D graphics, and real-time video processing.",
+    "fetchedAt": "2026-05-22T00:38:20.130Z"
+  },
+  {
+    "url": "https://www.asrockrack.com/",
+    "status": 200,
+    "ok": false,
+    "title": "ASRock Rack 4U8G NVIDIA GPU Server",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:20.136Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA RTX PRO 5000 Blackwell",
+    "description": "Unlock the ultimate desktop experience with NVIDIA RTX PRO, The Top Platform for AI, Graphics, and Simulation.",
+    "fetchedAt": "2026-05-22T00:38:20.161Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA GeForce RTX 5090",
+    "description": "The most powerful GeForce GPU ever made, bringing game-changing capabilities to gamers and creators, powered by the NVIDIA Blackwell architecture and equipped with 32 GB of super-fast GDDR7 memory.",
+    "fetchedAt": "2026-05-22T00:38:20.237Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA GeForce RTX 5080",
+    "description": "Gear up for game-changing experiences with the NVIDIA GeForce RTX 5080 and AI-powered DLSS 4. Built with NVIDIA Blackwell and equipped with blistering-fast GDDR7 memory.",
+    "fetchedAt": "2026-05-22T00:38:20.293Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/",
+    "status": 200,
+    "ok": false,
+    "title": "NVIDIA GeForce RTX 4090",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:20.344Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/networking/interconnect/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA Networking NVIDIA LinkX 800G Cables",
+    "description": "NVIDIA Mellanox cables and transceivers for 10/25/40/50/100 and 200GbE enable the highest ROI and lowest TCO.",
+    "fetchedAt": "2026-05-22T00:38:20.346Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA GeForce RTX 5070 Ti",
+    "description": "Powered by NVIDIA Blackwell, GeForce RTX 50 Series GPUs bring game-changing capabilities to gamers and creators. Equipped with a massive level of AI horsepower, enables new experiences and next-level graphics fidelity.",
+    "fetchedAt": "2026-05-22T00:38:20.364Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4080-family/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA GeForce RTX 4080 SUPER",
+    "description": "Elevate your gaming and creative experience with the NVIDIA GeForce RTX 4080 SUPER and RTX 4080, featuring advanced ray tracing and AI-powered graphics.",
+    "fetchedAt": "2026-05-22T00:38:20.382Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+    "status": 200,
+    "ok": false,
+    "title": "NVIDIA Jetson AGX Orin 64GB",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:20.422Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA Jetson AGX Thor Developer Kit",
+    "description": "NVIDIA Jetson is the world’s leading AI computing platform for GPU-accelerated parallel processing in mobile embedded systems.",
+    "fetchedAt": "2026-05-22T00:38:20.424Z"
+  },
+  {
+    "url": "https://www.qct.io/",
+    "status": 403,
+    "ok": false,
+    "title": "QCT QuantaGrid D54Q-2U",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:20.854Z"
+  },
+  {
+    "url": "https://www.purestorage.com/products.html",
+    "status": 200,
+    "ok": false,
+    "title": "Pure Storage FlashArray//X20",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:20.894Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/products/storage.html",
+    "status": 200,
+    "ok": true,
+    "title": "HPE Alletra Storage MP B10000",
+    "description": "HPE enterprise storage solutions help simplify data management across hybrid cloud with an intelligent data platform and unified AI-driven experience.",
+    "fetchedAt": "2026-05-22T00:38:20.934Z"
+  },
+  {
+    "url": "https://www.dell.com/storage",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies PowerStore 500T",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:20.961Z"
+  },
+  {
+    "url": "https://www.hitachivantara.com/en-us/products/storage-platforms",
+    "status": 200,
+    "ok": false,
+    "title": "Hitachi Vantara VSP One Block 24",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:21.193Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/products/storage/alletra-4000.html",
+    "status": 200,
+    "ok": true,
+    "title": "HPE Alletra 4110",
+    "description": "Accelerate data centric workloads and data driven initiatives at any scale with HPE Alletra 4000 Data Storage Servers.",
+    "fetchedAt": "2026-05-22T00:38:21.278Z"
+  },
+  {
+    "url": "https://www.netapp.com/data-storage/",
+    "status": 200,
+    "ok": false,
+    "title": "NetApp AFF A1K",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:21.329Z"
+  },
+  {
+    "url": "https://www.vastdata.com/",
+    "status": 200,
+    "ok": true,
+    "title": "VAST Data VAST DataStore",
+    "description": "VAST delivers the first AI Operating System, unifying storage, database, and compute to drive agentic computing and data intensive workloads. Learn more.",
+    "fetchedAt": "2026-05-22T00:38:21.460Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/shop/cyber-resilience/sc/cyber-resilience",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies PowerProtect DD3300",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:21.543Z"
+  },
+  {
+    "url": "https://www.quantum.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Quantum Myriad All-Flash File and Object Storage",
+    "description": "From high-performance ingest that powers AI applications and demanding data-intensive workloads, to massive, durable data lakes to fuel AI models, Quantum offers the most comprehensive and cost-efficient data management solutions.",
+    "fetchedAt": "2026-05-22T00:38:21.603Z"
+  },
+  {
+    "url": "https://www.ibm.com/storage",
+    "status": 200,
+    "ok": false,
+    "title": "IBM FlashSystem 5300",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:21.775Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/storage/storeonce.html",
+    "status": 200,
+    "ok": true,
+    "title": "HPE StoreOnce 3760",
+    "description": "Boost efficiency and performance with HPE StoreOnce hybrid cloud data protection systems. Guard against threats and malware for less than traditional backups.",
+    "fetchedAt": "2026-05-22T00:38:21.834Z"
+  },
+  {
+    "url": "https://www.infinidat.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Infinidat InfiniBox SSA G4",
+    "description": "Infinidat&#039;s enterprise storage solutions offer the performance, flexibility and reliability necessary to support today&#039;s data intensive enterprises.",
+    "fetchedAt": "2026-05-22T00:38:21.967Z"
+  },
+  {
+    "url": "https://www.exagrid.com/",
+    "status": 200,
+    "ok": false,
+    "title": "ExaGrid EX10",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:22.467Z"
+  },
+  {
+    "url": "https://www.ddn.com/",
+    "status": 200,
+    "ok": false,
+    "title": "DDN AI400X3",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:22.621Z"
+  },
+  {
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/",
+    "status": 200,
+    "ok": true,
+    "title": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "description": "Get equipped for supercharged gaming and creating with NVIDIA GeForce RTX 4070 Ti SUPER, RTX 4070 SUPER, RTX 4070 Ti, and RTX 4070 graphics cards.",
+    "fetchedAt": "2026-05-22T00:38:22.634Z"
+  },
+  {
+    "url": "https://www.veritas.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Veritas Flex Appliance 5150",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:22.667Z"
+  },
+  {
+    "url": "https://www.rubrik.com/products",
+    "status": 200,
+    "ok": false,
+    "title": "Rubrik r6408s Appliance",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:22.668Z"
+  },
+  {
+    "url": "https://stonefly.com/",
+    "status": 403,
+    "ok": false,
+    "title": "StoneFly DR365V Veeam-Ready Appliance",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:22.777Z"
+  },
+  {
+    "url": "https://www.commvault.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Commvault HyperScale X Appliance",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:22.805Z"
+  },
+  {
+    "url": "https://www.arcserve.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Arcserve UDP Appliance 9500",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:22.825Z"
+  },
+  {
+    "url": "https://www.cohesity.com/products/data-protect/",
+    "status": 200,
+    "ok": false,
+    "title": "Cohesity C5016 Appliance",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:22.848Z"
+  },
+  {
+    "url": "https://www.unitrends.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Unitrends Recovery Series 944S",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:22.882Z"
+  },
+  {
+    "url": "https://www.n-able.com/",
+    "status": 200,
+    "ok": true,
+    "title": "N-able Cove Data Protection Appliance",
+    "description": "Software, resources, and tools for MSPs and IT departments with best-in-class Remote Monitoring & Management, Data Protection, and Security solutions.",
+    "fetchedAt": "2026-05-22T00:38:22.943Z"
+  },
+  {
+    "url": "https://www.cisco.com/site/us/en/products/security/firewalls/index.html",
+    "status": 200,
+    "ok": false,
+    "title": "Cisco Firepower 1010",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:23.002Z"
+  },
+  {
+    "url": "https://buy.hpe.com/us/en/storage/disk-storage-systems/storeonce-systems/p/s4p72a",
+    "status": 200,
+    "ok": true,
+    "title": "HPE StoreOnce 3720",
+    "description": "HPE StoreOnce 3720 24TB Base System delivers scalable, efficient backup with 24TB capacity, ensuring fast, reliable data protection for growing enterprise needs.",
+    "fetchedAt": "2026-05-22T00:38:23.004Z"
+  },
+  {
+    "url": "https://www.paloaltonetworks.com/network-security/next-generation-firewall",
+    "status": 200,
+    "ok": false,
+    "title": "Palo Alto Networks PA-440",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:23.364Z"
+  },
+  {
+    "url": "https://www.checkpoint.com/quantum/",
+    "status": 200,
+    "ok": false,
+    "title": "Check Point Quantum 3600",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:23.425Z"
+  },
+  {
+    "url": "https://www.fortinet.com/products/next-generation-firewall",
+    "status": 200,
+    "ok": false,
+    "title": "Fortinet FortiGate 60F",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:23.455Z"
+  },
+  {
+    "url": "https://www.sonicwall.com/products/firewalls",
+    "status": 200,
+    "ok": false,
+    "title": "SonicWall NSa 4700",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:23.714Z"
+  },
+  {
+    "url": "https://www.sophos.com/en-us/products/next-gen-firewall",
+    "status": 200,
+    "ok": false,
+    "title": "Sophos XGS 4300",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:23.755Z"
+  },
+  {
+    "url": "https://www.cisco.com/site/us/en/products/networking/switches/index.html",
+    "status": 200,
+    "ok": false,
+    "title": "Cisco Catalyst 9600",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:23.813Z"
+  },
+  {
+    "url": "https://www.cisco.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Cisco ASR 9904",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:23.868Z"
+  },
+  {
+    "url": "https://www.barracuda.com/products/backup",
+    "status": 200,
+    "ok": true,
+    "title": "Barracuda Backup 1090",
+    "description": "Barracuda offers a simple and cost-effective data backup and cloud storage solutions that can be deployed in any environment -- on-premises appliance, virtual and public cloud.",
+    "fetchedAt": "2026-05-22T00:38:23.926Z"
+  },
+  {
+    "url": "https://www.juniper.net/us/en/products/routers/mx-series.html",
+    "status": 200,
+    "ok": false,
+    "title": "Juniper MX304",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:24.180Z"
+  },
+  {
+    "url": "https://www.juniper.net/",
+    "status": 200,
+    "ok": false,
+    "title": "Juniper ACX7100",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:24.323Z"
+  },
+  {
+    "url": "https://www.f5.com/products/big-ip-services",
+    "status": 200,
+    "ok": false,
+    "title": "F5 BIG-IP i4600",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:24.495Z"
+  },
+  {
+    "url": "https://www.watchguard.com/wgrd-products/firewall-appliances",
+    "status": 200,
+    "ok": true,
+    "title": "WatchGuard Firebox M590",
+    "description": "WatchGuard&#039;s Firebox products offer unparalleled performance and security, whether on-premises or in the Cloud. Discover the WatchGuard difference today.",
+    "fetchedAt": "2026-05-22T00:38:24.876Z"
+  },
+  {
+    "url": "https://www.nokia.com/networks/ip-networks/",
+    "status": 200,
+    "ok": false,
+    "title": "Nokia 7220 IXR-D4",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:25.075Z"
+  },
+  {
+    "url": "https://www.ciena.com/",
+    "status": 403,
+    "ok": false,
+    "title": "Ciena WaveRouter",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:25.163Z"
+  },
+  {
+    "url": "https://www.arista.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Arista 7800R4",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:25.187Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/networking.html",
+    "status": 200,
+    "ok": false,
+    "title": "HPE Aruba CX 10000",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:25.293Z"
+  },
+  {
+    "url": "https://ui.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Ubiquiti Enterprise Fortress Gateway",
+    "description": "UniFi is rethinking IT with industry-leading products for enterprise networking, security, and more unified in an incredible software interface.",
+    "fetchedAt": "2026-05-22T00:38:25.445Z"
+  },
+  {
+    "url": "https://www.juniper.net/us/en/products/security/srx-series.html",
+    "status": 200,
+    "ok": false,
+    "title": "Juniper SRX1500",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:25.530Z"
+  },
+  {
+    "url": "https://mikrotik.com/",
+    "status": 200,
+    "ok": false,
+    "title": "MikroTik CCR2216-1G-12XS-2XQ",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:25.776Z"
+  },
+  {
+    "url": "https://www.juniper.net/us/en/products/routers/ptx-series.html",
+    "status": 200,
+    "ok": false,
+    "title": "Juniper PTX10001-36MR",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:25.926Z"
+  },
+  {
+    "url": "https://www.micron.com/products/memory/dram-modules/",
+    "status": 200,
+    "ok": false,
+    "title": "Micron 128GB DDR5 MRDIMM",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:25.982Z"
+  },
+  {
+    "url": "https://e.huawei.com/en/products/switches/data-center-switches",
+    "status": 200,
+    "ok": false,
+    "title": "Huawei CloudEngine 16800",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:26.083Z"
+  },
+  {
+    "url": "https://buy.hpe.com/us/en/Compute/Rack-Servers/Proliant-Compute-XD600-Servers/Proliant-Compute-XD600-Server/HPE-ProLiant-Compute-XD685-Air-Cooling-Server/p/S4Q28A",
+    "status": 200,
+    "ok": false,
+    "title": "HPE ProLiant Compute XD685",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:26.119Z"
+  },
+  {
+    "url": "https://www.extremenetworks.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Extreme Networks SLX 9740",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:26.121Z"
+  },
+  {
+    "url": "https://www.micron.com/products/memory/cxl-memory",
+    "status": 200,
+    "ok": true,
+    "title": "Micron CZ120 CXL Memory Expansion Module",
+    "description": "Micron's CXL-based CZ120 memory expansion module is designed for the next-generation data center. Micron's CZ120 module enables memory coherency between CPU memory and attached memory devices.",
+    "fetchedAt": "2026-05-22T00:38:26.217Z"
+  },
+  {
+    "url": "https://www.kingston.com/en/memory/server-premier",
+    "status": 403,
+    "ok": false,
+    "title": "Kingston Server Premier DDR5 RDIMM 128GB",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:26.219Z"
+  },
+  {
+    "url": "https://semiconductor.samsung.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Samsung CXL Memory Expander",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:26.235Z"
+  },
+  {
+    "url": "https://www.seagate.com/products/enterprise-drives/exos-2x/",
+    "status": 0,
+    "ok": false,
+    "title": "Seagate Exos 2X18",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:26.272Z"
+  },
+  {
+    "url": "https://www.seagate.com/products/ssd/nytro/",
+    "status": 0,
+    "ok": false,
+    "title": "Seagate Nytro 4350 NVMe SSD",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:26.276Z"
+  },
+  {
+    "url": "https://semiconductor.samsung.com/dram/module/",
+    "status": 200,
+    "ok": false,
+    "title": "Samsung DDR5 MRDIMM",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:26.330Z"
+  },
+  {
+    "url": "https://memverge.com/",
+    "status": 200,
+    "ok": false,
+    "title": "MemVerge Memory Machine CXL",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:26.570Z"
+  },
+  {
+    "url": "https://business.kioxia.com/en-us/ssd/data-center-ssd.html",
+    "status": 200,
+    "ok": true,
+    "title": "Kioxia CD8P Series NVMe SSD",
+    "description": "Data Center SSDs that equipped KIOXIA original flash memory and controller offer high performance, reliability, low power comsumption, which suitable for low end computing, server and cloud data center systems",
+    "fetchedAt": "2026-05-22T00:38:26.813Z"
+  },
+  {
+    "url": "https://www.inspursystems.com/product/ai-servers/",
+    "status": 0,
+    "ok": false,
+    "title": "Inspur NF5688M7",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:26.923Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/shop/workstations-isv-certified/sf/precision-desktops",
+    "status": 200,
+    "ok": true,
+    "title": "Dell Technologies Precision 3680 Tower",
+    "description": "Precision fixed workstations are high performing desktop computers. Choose between a tower, rack, compact, or small workstation. Free shipping!",
+    "fetchedAt": "2026-05-22T00:38:27.805Z"
+  },
+  {
+    "url": "https://www.skhynix.com/",
+    "status": 200,
+    "ok": false,
+    "title": "SK hynix CMM-DDR5 CXL Memory",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:27.807Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/shop/workstations-isv-certified/sf/precision-laptops",
+    "status": 200,
+    "ok": true,
+    "title": "Dell Technologies Precision 5690",
+    "description": "Precision mobile workstations are thin, light & high-performance business laptops featuring a 4k touch display. Shop today & get free shipping!",
+    "fetchedAt": "2026-05-22T00:38:28.012Z"
+  },
+  {
+    "url": "https://www.edge-core.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Edgecore DCS520 800G Switch",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:28.303Z"
+  },
+  {
+    "url": "https://www.smartm.com/",
+    "status": 200,
+    "ok": false,
+    "title": "SMART Modular DDR5 RDIMM 128GB",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:28.371Z"
+  },
+  {
+    "url": "https://www.hp.com/us-en/workstations/workstation-pcs.html",
+    "status": 200,
+    "ok": false,
+    "title": "HP Z2 Tower G9",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:28.403Z"
+  },
+  {
+    "url": "https://www.atpinc.com/",
+    "status": 200,
+    "ok": false,
+    "title": "ATP Electronics DDR5 RDIMM 128GB",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:28.424Z"
+  },
+  {
+    "url": "https://www.lenovo.com/us/en/thinkstations/",
+    "status": 200,
+    "ok": true,
+    "title": "Lenovo ThinkStation P3 Tower",
+    "description": "Introducing our most technologically advanced line of workstations ever-more power, performance, and speed with the Lenovo ThinkStation PX, P7, and P5.",
+    "fetchedAt": "2026-05-22T00:38:28.436Z"
+  },
+  {
+    "url": "https://www.pugetsystems.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Puget Systems Puget AI Training Workstation",
+    "description": "Puget Systems specializes in tailor-made computing solutions for all business needs. We build quality workstations and servers for your unique workflows.",
+    "fetchedAt": "2026-05-22T00:38:28.519Z"
+  },
+  {
+    "url": "https://www.asus.com/",
+    "status": 200,
+    "ok": true,
+    "title": "ASUS Pro WS W790E-SAGE Workstation",
+    "description": "Driven by innovation & committed to quality, ASUS has a wide selection of best in class products. Find & buy a laptop, phone, router, monitor, motherboard & more",
+    "fetchedAt": "2026-05-22T00:38:28.615Z"
+  },
+  {
+    "url": "https://www.asus.com/business/",
+    "status": 200,
+    "ok": false,
+    "title": "ASUS ExpertCenter Pro ET900N G3",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:28.669Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/shop/workstations-isv-certified/sf/precision-rack-workstations",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies Precision 7960 Rack",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:28.749Z"
+  },
+  {
+    "url": "https://storage.toshiba.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Toshiba MG10F 22TB HDD",
+    "description": "Explore Toshiba's Storage US and hard drive HDD solutions. From enterprise to consumer HDDs, experience top-tier quality and performance for all storage needs.",
+    "fetchedAt": "2026-05-22T00:38:28.893Z"
+  },
+  {
+    "url": "https://lambdalabs.com/gpu-workstations",
+    "status": 404,
+    "ok": false,
+    "title": "Lambda Vector One",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:28.930Z"
+  },
+  {
+    "url": "https://www.supermicro.com/en/products/workstations",
+    "status": 404,
+    "ok": false,
+    "title": "Supermicro SuperWorkstation 7049GP-TRT",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:28.961Z"
+  },
+  {
+    "url": "https://www.apple.com/mac-pro/",
+    "status": 200,
+    "ok": true,
+    "title": "Apple Mac Pro",
+    "description": "The most powerful Mac laptops and desktops ever. Supercharged by Apple silicon. MacBook Neo, MacBook Air, MacBook Pro, iMac, Mac mini, and Mac Studio.",
+    "fetchedAt": "2026-05-22T00:38:29.085Z"
+  },
+  {
+    "url": "https://www.advantech.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Advantech MIC-733-AO",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:29.103Z"
+  },
+  {
+    "url": "https://www.apple.com/mac-studio/",
+    "status": 200,
+    "ok": true,
+    "title": "Apple Mac Studio M3 Ultra",
+    "description": "The ultimate pro desktop. Powered by M4 Max and M3 Ultra for all-out performance and extensive connectivity. Built for Apple Intelligence.",
+    "fetchedAt": "2026-05-22T00:38:29.161Z"
+  },
+  {
+    "url": "https://www.neousys-tech.com/",
+    "status": 403,
+    "ok": false,
+    "title": "Neousys Nuvo-10208GC",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:29.191Z"
+  },
+  {
+    "url": "https://www.onlogic.com/",
+    "status": 200,
+    "ok": false,
+    "title": "OnLogic Karbon 800",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:29.367Z"
+  },
+  {
+    "url": "https://www.pny.com/",
+    "status": 200,
+    "ok": false,
+    "title": "PNY RTX AI Workstation",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:29.459Z"
+  },
+  {
+    "url": "https://www.boxx.com/",
+    "status": 200,
+    "ok": false,
+    "title": "BOXX APEXX S3",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:29.521Z"
+  },
+  {
+    "url": "https://www.msi.com/",
+    "status": 200,
+    "ok": false,
+    "title": "MSI WS WRX90 Workstation",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:29.725Z"
+  },
+  {
+    "url": "https://www.dell.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies NativeEdge Edge Operations Software Appliance",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:29.808Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/compute/edgeline.html",
+    "status": 404,
+    "ok": false,
+    "title": "HPE Edgeline EL8000",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:29.857Z"
+  },
+  {
+    "url": "https://www.supermicro.com/en/solutions/edge-computing",
+    "status": 404,
+    "ok": false,
+    "title": "Supermicro SYS-E403-13E",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:30.071Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/shop/servers-storage-and-networking/sf/poweredge-rugged-servers",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies PowerEdge XR4000",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:30.177Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/servers/proliant-servers.html",
+    "status": 200,
+    "ok": true,
+    "title": "HPE ProLiant DL145 Gen11",
+    "description": "Power your hybrid world with next-gen HPE ProLiant Compute servers: secure, AI-driven, and energy-efficient solutions designed to drive innovation from edge to cloud.",
+    "fetchedAt": "2026-05-22T00:38:30.260Z"
+  },
+  {
+    "url": "https://www.lenovo.com/us/en/servers-storage/servers/edge/",
+    "status": 200,
+    "ok": false,
+    "title": "Lenovo ThinkEdge SE450",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:30.326Z"
+  },
+  {
+    "url": "https://www.beckhoff.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Beckhoff C6043 Industrial PC",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:30.343Z"
+  },
+  {
+    "url": "https://www.aaeon.com/",
+    "status": 200,
+    "ok": false,
+    "title": "AAEON BOXER-8641AI",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:30.518Z"
+  },
+  {
+    "url": "https://www.cincoze.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Cincoze GM-1000",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:30.640Z"
+  },
+  {
+    "url": "https://www.se.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Schneider Electric Galaxy VS UPS",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:30.732Z"
+  },
+  {
+    "url": "https://www.siemens.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Siemens SIMATIC IPC BX-59A",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:31.095Z"
+  },
+  {
+    "url": "https://www.apc.com/",
+    "status": 200,
+    "ok": false,
+    "title": "APC NetShelter SX 42U Rack",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:31.102Z"
+  },
+  {
+    "url": "https://www.rittal.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Rittal VX IT Rack",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:31.199Z"
+  },
+  {
+    "url": "https://www.vertiv.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Vertiv Liebert APM2 UPS",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:31.411Z"
+  },
+  {
+    "url": "https://www.eaton.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Eaton 93PR UPS",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:31.526Z"
+  },
+  {
+    "url": "https://www.axiomtek.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Axiomtek AIE900A-AO",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:31.590Z"
+  },
+  {
+    "url": "https://www.panduit.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Panduit FlexFusion Cabinet",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:31.732Z"
+  },
+  {
+    "url": "https://www.aten.com/",
+    "status": 403,
+    "ok": false,
+    "title": "ATEN KN8132V KVM",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:31.752Z"
+  },
+  {
+    "url": "https://www.kontron.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Kontron KBox A-250",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:31.786Z"
+  },
+  {
+    "url": "https://www.chatsworth.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Chatsworth Products ZetaFrame Cabinet",
+    "description": "Explore high‑performance server racks, data center cabinets, and power distribution solutions from CPI. Optimize space, cooling and uptime today.",
+    "fetchedAt": "2026-05-22T00:38:31.825Z"
+  },
+  {
+    "url": "https://www.servertech.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Legrand Server Technology PRO4X PDU",
+    "description": "Server Technology produces the highest quality Data Center rackmount power distribution units (PDUs) and monitoring solutions.",
+    "fetchedAt": "2026-05-22T00:38:31.972Z"
+  },
+  {
+    "url": "https://www.dfi.com/",
+    "status": 200,
+    "ok": false,
+    "title": "DFI EC90A-TGU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:31.999Z"
+  },
+  {
+    "url": "https://www.sunbirddcim.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Sunbird dcTrack DCIM",
+    "description": "Sunbird is among the most reputed DCIM companies offering data center infrastructure management software, cable management system, infrastructure design and optimization services. Free Consultation 1.800.724.8090.",
+    "fetchedAt": "2026-05-22T00:38:32.061Z"
+  },
+  {
+    "url": "https://www.raritan.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Legrand Raritan PX4 Rack PDU",
+    "description": "Raritan is a leading provider of power management solutions, DCIM software, and KVM-over-IP for data centers of all sizes.",
+    "fetchedAt": "2026-05-22T00:38:32.129Z"
+  },
+  {
+    "url": "https://www.ekkosense.com/",
+    "status": 200,
+    "ok": false,
+    "title": "EkkoSense EkkoSoft Critical",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:32.231Z"
+  },
+  {
+    "url": "https://www.supermicro.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Supermicro X13DAI-T",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:32.246Z"
+  },
+  {
+    "url": "https://www.zutacore.com/",
+    "status": 200,
+    "ok": false,
+    "title": "ZutaCore HyperCool CDU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:32.263Z"
+  },
+  {
+    "url": "https://www.gigabyte.com/Enterprise",
+    "status": 200,
+    "ok": false,
+    "title": "GIGABYTE MZ73-LM0",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:32.308Z"
+  },
+  {
+    "url": "https://www.intel.com/content/www/us/en/products/details/servers.html",
+    "status": 200,
+    "ok": true,
+    "title": "Intel M50FCP Server Board",
+    "description": "Find the right Intel® Server Products powered by Intel® processors including boards, chassis, and systems delivering high performance and efficiency.",
+    "fetchedAt": "2026-05-22T00:38:32.405Z"
+  },
+  {
+    "url": "https://www.mitacmct.com/",
+    "status": 0,
+    "ok": false,
+    "title": "MiTAC G4520G6 Barebone",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:32.460Z"
+  },
+  {
+    "url": "https://www.nvent.com/",
+    "status": 200,
+    "ok": false,
+    "title": "nVent RackPower PDU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:32.536Z"
+  },
+  {
+    "url": "https://www.wiwynn.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Wiwynn SV300G4 Server Barebone",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:32.638Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/dt/converged-infrastructure/vxrail/index.htm",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies VxRail E660",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:32.932Z"
+  },
+  {
+    "url": "https://www.tyan.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Tyan Tomcat HX S8030",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:32.977Z"
+  },
+  {
+    "url": "https://www.cyberpowersystems.com/",
+    "status": 200,
+    "ok": true,
+    "title": "CyberPower OL10KRT UPS",
+    "description": "CyberPower designs, engineers and manufactures UPS systems, PDUs, surge protectors, and connectivity products for IT Professionals and power enthusiasts.",
+    "fetchedAt": "2026-05-22T00:38:33.065Z"
+  },
+  {
+    "url": "https://tripplite.eaton.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Tripp Lite SmartOnline 20kVA UPS",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:33.196Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/dt/storage/powerflex.htm",
+    "status": 200,
+    "ok": false,
+    "title": "Dell Technologies PowerFlex Appliance",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:33.550Z"
+  },
+  {
+    "url": "https://www.nutanix.com/products/hardware-platforms",
+    "status": 200,
+    "ok": false,
+    "title": "Nutanix NX-1175S-G9",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:33.766Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/storage/hci.html",
+    "status": 404,
+    "ok": false,
+    "title": "HPE Alletra dHCI",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:34.083Z"
+  },
+  {
+    "url": "https://www.aicipc.com/",
+    "status": 200,
+    "ok": true,
+    "title": "AIC SB407-TU Barebone",
+    "description": "As the leading server and storage manufacturer, AIC focuses on providing OEM, ODM and COTS hardware solutions and services for all business needs.",
+    "fetchedAt": "2026-05-22T00:38:34.491Z"
+  },
+  {
+    "url": "https://servers.asus.com/",
+    "status": 200,
+    "ok": true,
+    "title": "ASUS Pro WS W790E-SAGE SE",
+    "description": "ASUS servers and workstations deliver high quality leading solutions for 5G, edge, data center, enterprise, cloud, HPC and AI applications.",
+    "fetchedAt": "2026-05-22T00:38:34.563Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/integrated-systems/simplivity.html",
+    "status": 200,
+    "ok": true,
+    "title": "HPE SimpliVity 380 Gen11",
+    "description": "Simplify and accelerate your IT with HPE SimpliVity Hyperconverged, an intelligent, hyper-efficient HCI solution for edge, VDI, and general virtualization workloads.",
+    "fetchedAt": "2026-05-22T00:38:34.676Z"
+  },
+  {
+    "url": "https://www.starwindsoftware.com/",
+    "status": 403,
+    "ok": false,
+    "title": "StarWind HCA Appliance",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:34.778Z"
+  },
+  {
+    "url": "https://www.hpe.com/",
+    "status": 200,
+    "ok": false,
+    "title": "HPE ProLiant for VMware vSAN ReadyNode",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:34.824Z"
+  },
+  {
+    "url": "https://www.lenovo.com/us/en/servers-storage/solutions/thinkagile/",
+    "status": 200,
+    "ok": false,
+    "title": "Lenovo ThinkAgile VX7530",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:34.830Z"
+  },
+  {
+    "url": "https://www.chenbro.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Chenbro RM41300-FS81 Barebone",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:34.834Z"
+  },
+  {
+    "url": "https://www.fujitsu.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Fujitsu PRIMERGY Integrated System PRIMEFLEX",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:34.934Z"
+  },
+  {
+    "url": "https://www.datacore.com/",
+    "status": 200,
+    "ok": false,
+    "title": "DataCore Bolt HCI Appliance",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:35.098Z"
+  },
+  {
+    "url": "https://www.hitachivantara.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Hitachi Vantara Unified Compute Platform HC",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:35.201Z"
+  },
+  {
+    "url": "https://www.netapp.com/",
+    "status": 200,
+    "ok": true,
+    "title": "NetApp Keystone FlexPod Validated Infrastructure",
+    "description": "The only enterprise-grade storage service that's embedded into the major public cloud providers, NetApp turns disruption into opportunity with intelligent data infrastructure for any data, any workload, and any environment.",
+    "fetchedAt": "2026-05-22T00:38:35.222Z"
+  },
+  {
+    "url": "https://www.dell.com/en-us/shop/partsbytype/spareandreplacementpartsselector/poweredge-servers",
+    "status": 200,
+    "ok": true,
+    "title": "Dell Technologies PowerEdge R760 1100W Titanium Hot-Plug PSU",
+    "description": "Find replacement parts and upgrades for Your Dell system by selecting a brand or product model. Find compatible Spare and Replacement Parts for your Dell device - PowerEdge Servers.",
+    "fetchedAt": "2026-05-22T00:38:35.310Z"
+  },
+  {
+    "url": "https://www.scalecomputing.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Scale Computing HE150 Appliance",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:35.387Z"
+  },
+  {
+    "url": "https://www.qnap.com/",
+    "status": 200,
+    "ok": true,
+    "title": "QNAP Rackmount NAS Drive Tray",
+    "description": "Accelerate workflows, protect data, and strengthen IT/OT resilience—powered by integrated NAS, High Availability, networking, Edge AI servers, video surveillance, and myQNAPcloud One.",
+    "fetchedAt": "2026-05-22T00:38:35.469Z"
+  },
+  {
+    "url": "https://support.hpe.com/",
+    "status": 200,
+    "ok": false,
+    "title": "HPE ProLiant DL380 Gen11 1000W Flex Slot Titanium PSU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:35.475Z"
+  },
+  {
+    "url": "https://www.synology.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Synology RKS-02 Rail and Drive Tray Kit",
+    "description": "Synology uniquely enables you to manage, secure, and protect your data - at the scale needed to accommodate the exponential data growth of the digital world.",
+    "fetchedAt": "2026-05-22T00:38:35.507Z"
+  },
+  {
+    "url": "https://www.intel.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Intel Ethernet Network Adapter E810-CQDA2",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:35.513Z"
+  },
+  {
+    "url": "https://www.broadcom.com/products/ethernet-connectivity/network-adapters",
+    "status": 200,
+    "ok": true,
+    "title": "Broadcom BCM57508 100G OCP NIC",
+    "description": "NetXtreme® Ethernet network server adapters deliver the world’s best performing and most secure solutions for standard PCIe NICs and Open Compute Project (OCP) adapters at 1/10/25/50/100/200Gb with robust and market-leading features such as TruFlow™, TruManage™, and market-leading performance",
+    "fetchedAt": "2026-05-22T00:38:35.530Z"
+  },
+  {
+    "url": "https://www.broadcom.com/products/storage/",
+    "status": 200,
+    "ok": false,
+    "title": "Broadcom MegaRAID 9560-16i",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:35.553Z"
+  },
+  {
+    "url": "https://www.broadcom.com/products/storage/fibre-channel-host-bus-adapters",
+    "status": 200,
+    "ok": true,
+    "title": "Broadcom Emulex LPe36002 64G Fibre Channel HBA",
+    "description": "Emulex 32Gb/16Gb/8Gb Fibre Channel HBAs deliver the ultimate performance, scalability, reliability, management and diagnostics for low latency flash storage arrays, HDD arrays and mission-critical app",
+    "fetchedAt": "2026-05-22T00:38:35.633Z"
+  },
+  {
+    "url": "https://www.ibm.com/",
+    "status": 404,
+    "ok": false,
+    "title": "IBM Power 10 Server Hot-Swap PSU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:35.675Z"
+  },
+  {
+    "url": "https://www.microchip.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Adaptec / Microchip SmartRAID 3204-8i",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:35.682Z"
+  },
+  {
+    "url": "https://www.fortinet.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Fortinet FG-TRAN-QSFP28-SR4",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:35.777Z"
+  },
+  {
+    "url": "https://www.checkpoint.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Check Point Quantum 6200 Power Supply",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:35.914Z"
+  },
+  {
+    "url": "https://support.lenovo.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Lenovo ThinkSystem 1100W Platinum Hot-Swap PSU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:35.969Z"
+  },
+  {
+    "url": "https://www.purestorage.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Pure Storage FlashArray Controller Module",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:36.009Z"
+  },
+  {
+    "url": "https://www.paloaltonetworks.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Palo Alto Networks PAN-QSFP-100GBASE-SR4",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:36.020Z"
+  },
+  {
+    "url": "https://www.broadcom.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Broadcom MegaRAID 8i SAS HBA",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:36.060Z"
+  },
+  {
+    "url": "https://www.marvell.com/products/fibre-channel-adapters.html",
+    "status": 404,
+    "ok": false,
+    "title": "Marvell QLogic QLE2772 32G Fibre Channel HBA",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:36.187Z"
+  },
+  {
+    "url": "https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html",
+    "status": 200,
+    "ok": false,
+    "title": "NVIDIA Networking ConnectX-7 OCP 3.0 25GbE Adapter",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:36.252Z"
+  },
+  {
+    "url": "https://www.hpe.com/us/en/collaterals/collateral.a00039982enw.html",
+    "status": 200,
+    "ok": false,
+    "title": "HPE ProLiant DL380 Gen11 800W Platinum PSU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:36.269Z"
+  },
+  {
+    "url": "https://www.f5.com/",
+    "status": 200,
+    "ok": false,
+    "title": "F5 BIG-IP iSeries Power Supply",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:36.367Z"
+  },
+  {
+    "url": "https://store.supermicro.com/server-accessories.html",
+    "status": 200,
+    "ok": false,
+    "title": "Supermicro SYS-221H-TNR 1000W Redundant PSU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:36.392Z"
+  },
+  {
+    "url": "https://www.marvell.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Marvell QLogic FastLinQ 41262 25GbE Adapter",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:36.394Z"
+  },
+  {
+    "url": "https://datacenterstore.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Marvell QLogic QLE 8i SAS HBA",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:36.757Z"
+  },
+  {
+    "url": "https://www.eaton.com/us/en-us/products/backup-power-ups-surge-it-power-distribution.html",
+    "status": 200,
+    "ok": true,
+    "title": "Eaton 9PX 1000VA Rack UPS",
+    "description": "Backup power & protection: UPS, surge protective devices, PDU, ATS, generators, DC power & management software. Check out our comprehensive portfolio!",
+    "fetchedAt": "2026-05-22T00:38:36.892Z"
+  },
+  {
+    "url": "https://www.acbel.com/",
+    "status": 403,
+    "ok": false,
+    "title": "AcBel CRPS 3200W Titanium PSU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:37.201Z"
+  },
+  {
+    "url": "https://www.vertiv.com/en-us/products/",
+    "status": 200,
+    "ok": false,
+    "title": "Vertiv Liebert GXT5 1000VA Rack UPS",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:37.242Z"
+  },
+  {
+    "url": "https://www.socomec.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Socomec MODULYS 20kW UPS",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:37.483Z"
+  },
+  {
+    "url": "https://www.fs.com/",
+    "status": 200,
+    "ok": true,
+    "title": "FS.com 800G OSFP 2xFR4 Transceiver",
+    "description": "As a worldwide provider of high-performance network products and solutions, FS offers switches, optical transceivers, cabling systems, and management software for AI clusters, data centers, and enterprise networks. With global warehousing, fast delivery, and local technical support, we simplify network design and deployment worldwide.",
+    "fetchedAt": "2026-05-22T00:38:37.695Z"
+  },
+  {
+    "url": "https://www.cyberpowersystems.com/products/",
+    "status": 200,
+    "ok": false,
+    "title": "CyberPower Smart App Online 1000VA Rack UPS",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:37.843Z"
+  },
+  {
+    "url": "https://www.riello-ups.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Riello UPS Sentinel Rack 1000VA Rack UPS",
+    "description": "Riello UPS power supply solutions, producing high‐grade, low‐impact UPS power delivery units. Delivering uninterrupted and unbreachable power to work and...",
+    "fetchedAt": "2026-05-22T00:38:37.859Z"
+  },
+  {
+    "url": "https://www.apple.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Apple MacBook Pro 14 Core Ultra 5 Config",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:38.014Z"
+  },
+  {
+    "url": "https://www.lenovo.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Lenovo ThinkPad T14 Gen 5 Core Ultra 5 Config",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:38.067Z"
+  },
+  {
+    "url": "https://www.legrand.us/",
+    "status": 200,
+    "ok": false,
+    "title": "Legrand Starline Track Busway 16A ATS",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:38.294Z"
+  },
+  {
+    "url": "https://www.samsung.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Samsung Galaxy Book4 Business Core Ultra 5 Config",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:38.428Z"
+  },
+  {
+    "url": "https://www.hp.com/",
+    "status": 200,
+    "ok": false,
+    "title": "HP EliteBook 840 G11 Core Ultra 5 Config",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:38.540Z"
+  },
+  {
+    "url": "https://www.getac.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Getac F110 Panel PC",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:38.775Z"
+  },
+  {
+    "url": "https://www.delta-emea.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Delta DPS 3200W Titanium PSU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:38.847Z"
+  },
+  {
+    "url": "https://www.zebra.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Zebra ET60 Panel PC",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:38.941Z"
+  },
+  {
+    "url": "https://www.lantronix.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Lantronix SLC 8000 Console Server",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:39.141Z"
+  },
+  {
+    "url": "https://opengear.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Opengear OM2200 Console Server",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:39.286Z"
+  },
+  {
+    "url": "https://spectralogic.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Spectra TFinity LTO-9 Drive",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:39.472Z"
+  },
+  {
+    "url": "https://sps.honeywell.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Honeywell RT10A Panel PC",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:39.543Z"
+  },
+  {
+    "url": "https://www.logitech.com/",
+    "status": 0,
+    "ok": false,
+    "title": "Logitech Rally Bar Video Bar",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:39.887Z"
+  },
+  {
+    "url": "https://www.liteon.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Lite-On CRPS 3000W Titanium PSU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:39.973Z"
+  },
+  {
+    "url": "https://www.barco.com/",
+    "status": 403,
+    "ok": false,
+    "title": "Barco ClickShare Video Bar",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:40.065Z"
+  },
+  {
+    "url": "https://www.grandstream.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Grandstream GRP2616 Desk Phone",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:40.246Z"
+  },
+  {
+    "url": "https://www.igel.com/",
+    "status": 200,
+    "ok": false,
+    "title": "IGEL UD7 Thin Client",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:40.266Z"
+  },
+  {
+    "url": "https://www.10zig.com/",
+    "status": 200,
+    "ok": true,
+    "title": "10ZiG 6048q Thin Client",
+    "description": "Flexible, Secure, Modernized Thin Clients and Zero Clients with No-Hassle Repurposing Software & Free Management | Single-Vendor VDI, DaaS & Web App Support",
+    "fetchedAt": "2026-05-22T00:38:40.343Z"
+  },
+  {
+    "url": "https://www.brother.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Brother TJ-4520TN Printer",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:40.351Z"
+  },
+  {
+    "url": "https://www.audiocodes.com/",
+    "status": 200,
+    "ok": false,
+    "title": "AudioCodes Mediant 800 Desk Phone",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:40.471Z"
+  },
+  {
+    "url": "https://www.yubico.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Yubico YubiKey 5 USB-A Token",
+    "description": "Get the YubiKey, the #1 security key, offering strong two factor authentication from industry leader Yubico.",
+    "fetchedAt": "2026-05-22T00:38:40.476Z"
+  },
+  {
+    "url": "https://www.yealink.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Yealink MeetingBoard Video Bar",
+    "description": "Yealink (Stock Code: 300628) is a global brand that specializes in video conferencing, voice communications and collaboration solutions with best-in-class quality, innovative technology and user-friendly experience. As one of the best providers in more than 140 countries and regions, Yealink ranks No.1 in the global market share of SIP phone shipments (Global IP Desktop Phone Growth Excellence Leadership Award Report, Frost & Sullivan, 2019).",
+    "fetchedAt": "2026-05-22T00:38:40.501Z"
+  },
+  {
+    "url": "https://www.epson.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Epson ColorWorks C6000 Printer",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:40.567Z"
+  },
+  {
+    "url": "https://www.lumentum.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Lumentum Datacom 10G SR SFP+",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:41.006Z"
+  },
+  {
+    "url": "https://www.coherent.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Coherent Datacom 10G SR SFP+",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:41.139Z"
+  },
+  {
+    "url": "https://www.belden.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Belden DataTwist Cat6A 1m",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:41.206Z"
+  },
+  {
+    "url": "https://www.flukenetworks.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Fluke LinkIQ Network Tester",
+    "description": "Certification, troubleshooting, and installation tools for professionals who install and maintain critical network cable infrastructure. To learn more, call 1-800-283-5853",
+    "fetchedAt": "2026-05-22T00:38:41.216Z"
+  },
+  {
+    "url": "https://cpl.thalesgroup.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Thales SafeNet eToken USB-A Token",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:41.297Z"
+  },
+  {
+    "url": "https://www.kensington.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Kensington VeriMark USB-A Token",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:41.299Z"
+  },
+  {
+    "url": "https://www.keysight.com/",
+    "status": 403,
+    "ok": false,
+    "title": "Keysight FieldFox Network Tester",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:41.377Z"
+  },
+  {
+    "url": "https://www.raspberrypi.com/",
+    "status": 403,
+    "ok": false,
+    "title": "Raspberry Pi Raspberry Pi 5 Board",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:41.435Z"
+  },
+  {
+    "url": "https://www.arduino.cc/",
+    "status": 200,
+    "ok": false,
+    "title": "Arduino Portenta Board",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:41.536Z"
+  },
+  {
+    "url": "https://www.fsp-group.com/",
+    "status": 200,
+    "ok": false,
+    "title": "FSP FSP3200-20HM Titanium PSU",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:41.651Z"
+  },
+  {
+    "url": "https://www.canon.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Canon imageRUNNER MFP",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:41.749Z"
+  },
+  {
+    "url": "https://www.netally.com/",
+    "status": 200,
+    "ok": true,
+    "title": "NetAlly EtherScope Network Tester",
+    "description": "NetAlly wired and wi-fi testers help network engineers and technicians better deploy, manage, and maintain today’s complex network troubleshooting. NetAlly continues to set the standard for portable network analysis tools that include LinkRunner®, LinkSprinter®, AirCheck®, EtherScope® nXG, and AirMagnet products.",
+    "fetchedAt": "2026-05-22T00:38:41.887Z"
+  },
+  {
+    "url": "https://www.rohde-schwarz.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Rohde & Schwarz Scope Rider Network Tester",
+    "description": "Rohde & Schwarz is ensuring a safer and connected world with its Test & Measurement, Technology Systems and Networks & Cybersecurity Divisions.",
+    "fetchedAt": "2026-05-22T00:38:42.020Z"
+  },
+  {
+    "url": "https://www.seeedstudio.com/",
+    "status": 200,
+    "ok": false,
+    "title": "Seeed reComputer Board",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:42.485Z"
+  },
+  {
+    "url": "https://www.waveshare.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Waveshare Compute Module Board",
+    "description": "Waveshare Electronics, Mini-PC, Development Board, Programmer, Debugger, Test Socket, Adapter...",
+    "fetchedAt": "2026-05-22T00:38:42.986Z"
+  },
+  {
+    "url": "https://www.ftsafe.com/",
+    "status": 200,
+    "ok": true,
+    "title": "Feitian ePass USB-A Token",
+    "description": "A professional Security Hardware and Solution Provider for PKI token, OTP (One Time Password) token and card, Smart Card and Reader, Software Protection Dongle, and Mobile Solution for Financial, Government, Enterprise, and Payment.",
+    "fetchedAt": "2026-05-22T00:38:43.015Z"
+  },
+  {
+    "url": "https://www.inspursystems.com/",
+    "status": 0,
+    "ok": false,
+    "title": "Inspur NF5688M7 Barebone",
+    "description": "",
+    "fetchedAt": "2026-05-22T00:38:43.149Z"
+  }
+]

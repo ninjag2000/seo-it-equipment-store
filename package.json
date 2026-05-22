@@ -1,0 +1,32 @@
+{
+  "name": "seo-it-equipment-store",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run data && next build",
+    "start": "next start",
+    "data": "node scripts/generate-data.mjs",
+    "descriptions:fetch": "node scripts/fetch-source-descriptions.mjs",
+    "images:fetch": "node scripts/fetch-source-images.mjs",
+    "check:data": "node scripts/check-data.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "lucide-react": "^1.16.0",
+    "next": "^16.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "slugify": "^1.6.9",
+    "xlsx": "^0.18.5"
+  }
+}
