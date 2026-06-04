@@ -1,8 +1,9 @@
 {
+  "productCount": 2000,
+  "categoryCount": 35,
+  "brandCount": 52,
+  "categoryBrandCount": 132,
   "siteUrl": "https://it-equipment.example",
-  "productCount": 5000,
-  "categoryCount": 132,
-  "brandCount": 192,
-  "categoryBrandCount": 600,
-  "updatedAt": "2026-05-22T15:11:27.818Z"
+  "sourceWorkbook": "source-data/premium_it_equipment_50k_plus.xlsx",
+  "generatedAt": "2026-06-05"
 }

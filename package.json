@@ -9,9 +9,10 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "npm run data && next build",
+    "build": "next build",
+    "build:with-data": "npm run data && next build",
     "start": "next start",
-    "data": "node scripts/generate-data.mjs",
+    "data": "node scripts/generate-catalog-from-premium.mjs",
     "descriptions:fetch": "node scripts/fetch-source-descriptions.mjs",
     "images:fetch": "node scripts/fetch-source-images.mjs",
     "check:data": "node scripts/check-data.mjs"

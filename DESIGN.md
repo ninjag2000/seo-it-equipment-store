@@ -1,418 +1,458 @@
 ---
 version: alpha
-name: Renault-design-analysis
+name: Revolut-design-analysis
 description: |
-  Renault's web presence pairs the freshly-modernised Renault diamond
-  (the 2021 flat-line rhombus mark) with a stark black-and-white canvas, a
-  signature Sunlight Yellow accent, and the proprietary NouvelR display
-  typeface. The system reads as confident, photography-first automotive — large
-  hero cars on neutral or atmospheric backdrops, square-edged or barely-rounded
-  containers, and a small disciplined palette where every coloured element is
-  intentional. Tile grids, full-bleed banners, and a recurring "configurator"
-  surface (white card, yellow accent dots, neutral product chrome) carry the
-  mass-market dealership tone without crossing into luxury.
+  Revolut's marketing surfaces pair a stark black canvas with the brand's
+  cobalt-violet (`#494fdf`) and a wide accent palette of deep, fully-saturated
+  product colours — teal, light-blue, deep pink, light-green, warning orange.
+  The system reads as fintech-meets-product-brochure: oversized 80px–136px
+  Aeonik Pro display headlines, generous whitespace, photography-led hero
+  bands, and full-width product mockups (cards, phones, terminals) shown as
+  hero objects inside near-black sections. Most surfaces are either black or
+  off-white; pill-shaped buttons and rounded-12/20px content cards carry the
+  consumer-financial-app feel without crossing into playful territory.
 
 colors:
-  primary: "#ffed00"
-  primary-deep: "#e6d200"
-  on-primary: "#000000"
-  ink: "#000000"
-  body: "#222222"
-  charcoal: "#333333"
-  mute: "#666666"
-  ash: "#8a8a8a"
-  stone: "#c4c4c4"
+  primary: "#494fdf"
+  primary-bright: "#4f55f1"
+  primary-deep: "#3a40c4"
+  on-primary: "#ffffff"
+  ink: "#191c1f"
+  body: "#1f2226"
+  charcoal: "#3a3d40"
+  mute: "#505a63"
+  ash: "#5c5e60"
+  stone: "#8d969e"
+  faint: "#c9c9cd"
   on-dark: "#ffffff"
   on-dark-mute: "rgba(255,255,255,0.72)"
-  canvas: "#ffffff"
-  surface-soft: "#f7f7f7"
+  canvas-light: "#ffffff"
+  canvas-dark: "#000000"
+  surface-soft: "#f4f4f4"
   surface-card: "#ffffff"
-  surface-dark: "#000000"
-  surface-deep: "#111111"
-  hairline: "#f2f2f2"
-  hairline-strong: "#000000"
-  divider-dark: "rgba(255,255,255,0.16)"
-  badge-new: "#ffed00"
-  link: "#0000ee"
-  error: "#be6464"
-  warning: "#f0ad4e"
-  success: "#8dc572"
-  info: "#337ab7"
+  surface-deep: "#0a0a0a"
+  surface-elevated: "#16181a"
+  hairline-light: "#e2e2e7"
+  hairline-dark: "rgba(255,255,255,0.12)"
+  hairline-strong: "#191c1f"
+  divider-soft: "rgba(255,255,255,0.06)"
+  accent-teal: "#00a87e"
+  accent-blue-link: "#376cd5"
+  accent-light-blue: "#007bc2"
+  accent-light-green: "#428619"
+  accent-green-text: "#006400"
+  accent-yellow: "#b09000"
+  accent-warning: "#ec7e00"
+  accent-pink: "#e61e49"
+  accent-danger: "#e23b4a"
+  accent-deep-red: "#8b0000"
+  accent-brown: "#936d62"
+  link: "#376cd5"
 
 typography:
+  display-xxl:
+    fontFamily: Aeonik Pro
+    fontSize: 136px
+    fontWeight: 500
+    lineHeight: 1.0
+    letterSpacing: -2.72px
   display-xl:
-    fontFamily: NouvelR
-    fontSize: 56px
-    fontWeight: 700
-    lineHeight: 0.95
-    letterSpacing: 0
+    fontFamily: Aeonik Pro
+    fontSize: 80px
+    fontWeight: 500
+    lineHeight: 1.0
+    letterSpacing: -0.8px
   display-lg:
-    fontFamily: NouvelR
-    fontSize: 40px
-    fontWeight: 700
-    lineHeight: 0.95
-    letterSpacing: 0
+    fontFamily: Aeonik Pro
+    fontSize: 48px
+    fontWeight: 500
+    lineHeight: 1.21
+    letterSpacing: -0.48px
   display-md:
-    fontFamily: NouvelR
-    fontSize: 32px
-    fontWeight: 700
-    lineHeight: 0.95
-    letterSpacing: 0
+    fontFamily: Aeonik Pro
+    fontSize: 40px
+    fontWeight: 500
+    lineHeight: 1.2
+    letterSpacing: -0.4px
   heading-lg:
-    fontFamily: NouvelR
-    fontSize: 24px
-    fontWeight: 700
-    lineHeight: 0.95
-    letterSpacing: 0
+    fontFamily: Aeonik Pro
+    fontSize: 32px
+    fontWeight: 500
+    lineHeight: 1.19
+    letterSpacing: -0.32px
   heading-md:
-    fontFamily: NouvelR
-    fontSize: 20px
-    fontWeight: 700
-    lineHeight: 0.95
+    fontFamily: Aeonik Pro
+    fontSize: 24px
+    fontWeight: 500
+    lineHeight: 1.33
     letterSpacing: 0
   heading-sm:
-    fontFamily: NouvelR
-    fontSize: 18px
-    fontWeight: 700
-    lineHeight: 1.0
-    letterSpacing: 0
-  subtitle:
-    fontFamily: NouvelR
-    fontSize: 19.2px
-    fontWeight: 600
-    lineHeight: 1.3
+    fontFamily: Aeonik Pro
+    fontSize: 20px
+    fontWeight: 500
+    lineHeight: 1.4
     letterSpacing: 0
   body-lg:
-    fontFamily: NouvelR
+    fontFamily: Inter
     fontSize: 18px
     fontWeight: 400
-    lineHeight: 1.5
-    letterSpacing: 0
+    lineHeight: 1.56
+    letterSpacing: -0.09px
   body-md:
-    fontFamily: NouvelR
+    fontFamily: Inter
     fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.4
-    letterSpacing: 0
+    lineHeight: 1.5
+    letterSpacing: 0.24px
+  body-md-bold:
+    fontFamily: Inter
+    fontSize: 16px
+    fontWeight: 600
+    lineHeight: 1.5
+    letterSpacing: 0.16px
   body-sm:
-    fontFamily: NouvelR
+    fontFamily: Inter
     fontSize: 14px
     fontWeight: 400
-    lineHeight: 1.57
-    letterSpacing: 0
+    lineHeight: 1.43
   button-lg:
-    fontFamily: NouvelR
-    fontSize: 16px
-    fontWeight: 700
-    lineHeight: 1.0
-    letterSpacing: 0
+    fontFamily: Aeonik Pro
+    fontSize: 20px
+    fontWeight: 500
+    lineHeight: 1.4
   button-md:
-    fontFamily: NouvelR
-    fontSize: 14.4px
-    fontWeight: 700
-    lineHeight: 1.0
-    letterSpacing: 0.144px
-  button-sm:
-    fontFamily: NouvelR
-    fontSize: 13px
+    fontFamily: Inter
+    fontSize: 16px
     fontWeight: 600
-    lineHeight: 1.2
-    letterSpacing: 0.13px
+    lineHeight: 1.5
+    letterSpacing: 0.24px
+  button-sm:
+    fontFamily: Inter
+    fontSize: 14px
+    fontWeight: 600
+    lineHeight: 1.43
   caption:
-    fontFamily: NouvelR
-    fontSize: 12px
+    fontFamily: Inter
+    fontSize: 13px
     fontWeight: 400
     lineHeight: 1.4
-    letterSpacing: 0
-  overline:
-    fontFamily: NouvelR
-    fontSize: 10px
+  link-emph:
+    fontFamily: Inter
+    fontSize: 16px
     fontWeight: 700
-    lineHeight: 1.45
-    letterSpacing: 0
+    lineHeight: 1.5
+    letterSpacing: 0.24px
 
 rounded:
   none: 0px
-  xs: 2px
-  sm: 3px
-  md: 4px
-  pill: 46px
+  sm: 8px
+  md: 12px
+  lg: 20px
+  xl: 28px
   full: 9999px
 
 spacing:
   xxs: 4px
-  xs: 8px
-  sm: 12px
-  md: 16px
-  lg: 20px
+  xs: 6px
+  sm: 8px
+  md: 14px
+  lg: 16px
   xl: 24px
   xxl: 32px
-  xxxl: 40px
-  section: 80px
+  xxxl: 48px
+  block: 80px
+  section: 88px
+  band: 120px
 
 components:
   button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
+    backgroundColor: "{colors.canvas-light}"
+    textColor: "{colors.canvas-dark}"
     typography: "{typography.button-md}"
-    rounded: "{rounded.xs}"
-    padding: 14px 24px
+    rounded: "{rounded.full}"
+    padding: 14px 28px
     height: 48px
   button-primary-pressed:
-    backgroundColor: "{colors.primary-deep}"
-    textColor: "{colors.on-primary}"
+    backgroundColor: "{colors.faint}"
+    textColor: "{colors.canvas-dark}"
     typography: "{typography.button-md}"
-    rounded: "{rounded.xs}"
-  button-secondary-dark:
-    backgroundColor: "{colors.surface-dark}"
+    rounded: "{rounded.full}"
+  button-dark:
+    backgroundColor: "{colors.canvas-dark}"
     textColor: "{colors.on-dark}"
     typography: "{typography.button-md}"
-    rounded: "{rounded.xs}"
-    padding: 14px 24px
-  button-outline-dark:
-    backgroundColor: "{colors.canvas}"
+    rounded: "{rounded.full}"
+    padding: 14px 28px
+    height: 48px
+  button-soft:
+    backgroundColor: "{colors.surface-soft}"
     textColor: "{colors.ink}"
     typography: "{typography.button-md}"
-    rounded: "{rounded.xs}"
-    padding: 13px 23px
+    rounded: "{rounded.full}"
+    padding: 14px 28px
+    height: 48px
   button-outline-light:
-    backgroundColor: "{colors.surface-dark}"
+    backgroundColor: "{colors.canvas-light}"
+    textColor: "{colors.ink}"
+    typography: "{typography.button-md}"
+    rounded: "{rounded.full}"
+    padding: 13px 27px
+    height: 48px
+  button-outline-dark:
+    backgroundColor: "{colors.canvas-dark}"
     textColor: "{colors.on-dark}"
     typography: "{typography.button-md}"
-    rounded: "{rounded.xs}"
-    padding: 13px 23px
-  button-pill:
-    backgroundColor: "{colors.canvas}"
+    rounded: "{rounded.full}"
+    padding: 13px 27px
+    height: 48px
+  button-pill-sm:
+    backgroundColor: "{colors.surface-soft}"
     textColor: "{colors.ink}"
     typography: "{typography.button-sm}"
-    rounded: "{rounded.pill}"
+    rounded: "{rounded.full}"
     padding: 8px 16px
     height: 36px
-  button-icon-square:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.xs}"
-    size: 40px
   text-input:
-    backgroundColor: "{colors.canvas}"
+    backgroundColor: "{colors.canvas-light}"
     textColor: "{colors.ink}"
     typography: "{typography.body-md}"
-    rounded: "{rounded.none}"
-    padding: 12px 16px
-    height: 48px
-  hero-banner:
-    backgroundColor: "{colors.surface-dark}"
+    rounded: "{rounded.md}"
+    padding: 14px 16px
+    height: 56px
+  hero-band-dark:
+    backgroundColor: "{colors.canvas-dark}"
     textColor: "{colors.on-dark}"
+    typography: "{typography.display-xxl}"
+    rounded: "{rounded.none}"
+    padding: 88px 24px
+  hero-band-photo:
+    backgroundColor: "{colors.canvas-dark}"
+    textColor: "{colors.on-dark}"
+    typography: "{typography.display-xl}"
     rounded: "{rounded.none}"
     padding: 0
-  promo-tile-light:
-    backgroundColor: "{colors.canvas}"
+  feature-card-light:
+    backgroundColor: "{colors.canvas-light}"
     textColor: "{colors.ink}"
-    typography: "{typography.heading-lg}"
-    rounded: "{rounded.none}"
+    typography: "{typography.body-md}"
+    rounded: "{rounded.lg}"
     padding: 32px
-  promo-tile-dark:
-    backgroundColor: "{colors.surface-dark}"
+  feature-card-dark:
+    backgroundColor: "{colors.surface-elevated}"
     textColor: "{colors.on-dark}"
-    typography: "{typography.heading-lg}"
-    rounded: "{rounded.none}"
+    typography: "{typography.body-md}"
+    rounded: "{rounded.lg}"
     padding: 32px
-  promo-tile-yellow:
+  plan-card:
+    backgroundColor: "{colors.surface-elevated}"
+    textColor: "{colors.on-dark}"
+    typography: "{typography.body-md}"
+    rounded: "{rounded.lg}"
+    padding: 32px
+  plan-card-featured:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
-    typography: "{typography.heading-lg}"
-    rounded: "{rounded.none}"
-    padding: 32px
-  vehicle-card:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.none}"
-    padding: 0
-  configurator-row:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
     typography: "{typography.body-md}"
-    rounded: "{rounded.none}"
-    padding: 24px 0
-  configurator-swatch:
+    rounded: "{rounded.lg}"
+    padding: 32px
+  product-mockup:
+    backgroundColor: "{colors.canvas-dark}"
+    textColor: "{colors.on-dark}"
+    rounded: "{rounded.xl}"
+    padding: 48px
+  download-tile:
     backgroundColor: "{colors.surface-soft}"
-    rounded: "{rounded.full}"
-    size: 56px
-  badge-new:
-    backgroundColor: "{colors.badge-new}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.button-md}"
-    rounded: "{rounded.full}"
-    padding: 6px 14px
-  nav-bar:
-    backgroundColor: "{colors.canvas}"
     textColor: "{colors.ink}"
+    typography: "{typography.body-sm}"
+    rounded: "{rounded.md}"
+    padding: 12px 20px
+    height: 56px
+  badge-tag:
+    backgroundColor: "{colors.surface-soft}"
+    textColor: "{colors.ink}"
+    typography: "{typography.caption}"
+    rounded: "{rounded.full}"
+    padding: 4px 12px
+  badge-feature:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
+    typography: "{typography.caption}"
+    rounded: "{rounded.full}"
+    padding: 4px 12px
+  nav-bar:
+    backgroundColor: "{colors.canvas-dark}"
+    textColor: "{colors.on-dark}"
     typography: "{typography.button-md}"
     rounded: "{rounded.none}"
-    height: 60px
+    height: 64px
   sub-nav-pill:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
+    backgroundColor: "{colors.surface-elevated}"
+    textColor: "{colors.on-dark}"
     typography: "{typography.button-sm}"
-    rounded: "{rounded.pill}"
+    rounded: "{rounded.full}"
     padding: 8px 16px
   footer:
-    backgroundColor: "{colors.surface-dark}"
-    textColor: "{colors.on-dark}"
+    backgroundColor: "{colors.canvas-dark}"
+    textColor: "{colors.on-dark-mute}"
     typography: "{typography.body-sm}"
     rounded: "{rounded.none}"
-    padding: 64px 24px
+    padding: 80px 24px
 ---
 
 ## Overview
 
-Renault's marketing surfaces are unapologetically high-contrast: a
-white canvas for browsing, a black canvas for product storytelling, and a
-single Sunlight Yellow accent (`{colors.primary}` — `#ffed00`) reserved for
-the most consequential actions. The brand's modernised flat diamond logo sets
-the tone — geometric, confident, slightly industrial — and the system follows
-suit. Square corners dominate, hairline borders are rare, and elevation is
-expressed through colour blocking rather than shadow.
+Revolut's marketing canvas operates in a high-contrast two-mode system: a
+**near-black storytelling canvas** (`{colors.canvas-dark}` — `#000000`)
+that hosts hero bands, product mockups, and the planning section, alternating
+with **white catalogue bands** (`{colors.canvas-light}` — `#ffffff`) that
+host comparison tables, FAQ rows, and download tiles. The two modes switch
+in full-bleed bands rather than soft transitions; sections slam against each
+other to create the magazine-spread rhythm the brand is known for.
 
-The typography is monolithic. Every text on the site is set in **NouvelR**,
-Renault's bespoke display family, with a strong preference for weight 700 at
-display sizes (with a tight `lineHeight: 0.95`) and weight 400 for body. There
-is no secondary serif, no decorative italic, no script — the discipline is
-the signature.
+The display typography is **Aeonik Pro at weight 500**, used at sizes from
+20px to 136px. The flagship hero ("Banking & Beyond", "Join the 70+ million
+using Revolut") sits at 80–136px with `lineHeight: 1.0` and tight negative
+letter-spacing. Body type is **Inter** at weight 400 — open-source,
+no-nonsense, paired with positive tracking (`0.24px`) on UI labels for
+slightly more mechanical precision.
 
-Page rhythm cycles between three surface modes: a **white catalogue mode** for
-listings and configurators (`{colors.canvas}` with hairline-thin
-`{colors.hairline}` dividers), a **black storytelling mode** for hero
-sections, lifestyle imagery, and the lower half of campaign pages, and brief
-**yellow accent moments** (`{colors.primary}` tiles, "NEW" badges, R5-coded
-yellow paint shots) that punctuate the otherwise neutral palette.
+The brand accent is `{colors.primary}` (`#494fdf`) — a saturated cobalt
+violet — but it appears scarcely on marketing surfaces. The actual primary
+CTA on the hero is the **white pill on black** ("Choose your subscription"),
+and the cobalt violet is reserved for featured plan cards, secondary CTAs in
+white sections, and the brand glyph itself. A wide secondary palette of deep
+teal, light-blue, deep-pink, light-green, warning orange, and yellow appears
+inside product mockups and feature illustrations — never as button surfaces.
 
 **Key Characteristics:**
-- Two-tone canvas system — `{colors.canvas}` (white) for browsing, `{colors.surface-dark}` (black) for storytelling — switched in full-bleed bands rather than subtle gradations.
-- A single brand accent — `{colors.primary}` Sunlight Yellow — used scarcely on primary CTAs, "NEW" badges, R5 hero photography, and configurator dot indicators.
-- **NouvelR everywhere**, with `{typography.display-xl}` headlines at 56px / weight 700 / `lineHeight: 0.95` so condensed multi-line headlines stack cleanly.
-- Square geometry: `{rounded.xs}` (2px) on buttons, `{rounded.none}` on tiles and product cards, `{rounded.pill}` reserved exclusively for sub-nav chips and decorative badges.
-- Photography-first product tiles — vehicle photos full-bleed inside otherwise neutral cards, with copy stacked beneath rather than overlaid.
-- Page-level rhythm cycles white → black → yellow accent → black, with the wordmark and footer always closing on `{colors.surface-dark}`.
+- Two-mode canvas system — `{colors.canvas-dark}` (true black) for storytelling, `{colors.canvas-light}` (white) for browsing — switched in full-bleed bands.
+- Display typography is **Aeonik Pro 500** at sizes 20–136px with tight `lineHeight: 1.0` and large negative letter-spacing on display sizes.
+- The actual primary CTA is `{component.button-primary}` — a **white pill with black text**, sitting on the dark canvas as the brightest pixel. Cobalt-violet `{colors.primary}` is reserved for featured plan cards and secondary CTAs.
+- Eight saturated accent colours live inside product mockups and illustrations only, never as button surfaces — teal, light-blue, deep-pink, light-green, warning orange, yellow, brown, danger red.
+- All buttons are pill-shaped (`{rounded.full}`); content cards use `{rounded.lg}` (20px); inputs and small chips use `{rounded.md}` (12px).
+- Photography is product-led — phone mockups, card mockups, terminal mockups — shown full-bleed inside dark sections with no caption overlay.
 
 ## Colors
 
 ### Brand & Accent
-- **Sunlight Yellow** (`{colors.primary}` — `#ffed00`): the brand accent. Reserved for primary CTAs, "NEW" / "yeni" badges, configurator dot indicators, and full-bleed promotional tiles. Never decorative.
-- **Sunlight Yellow Pressed** (`{colors.primary-deep}` — `#e6d200`): the active/pressed state of `{colors.primary}` buttons and tiles.
-- **On-Primary** (`{colors.on-primary}` — `#000000`): label colour on top of `{colors.primary}` surfaces. Yellow always pairs with black text — never white.
+- **Cobalt Violet** (`{colors.primary}` — `#494fdf`): the brand accent. Reserved for featured plan cards (`{component.plan-card-featured}`), the brand wordmark icon, and secondary CTAs in white-canvas regions.
+- **Cobalt Bright** (`{colors.primary-bright}` — `#4f55f1`): a one-step-up bright variant used in inline link colour and accent-photo headers.
+- **Cobalt Deep** (`{colors.primary-deep}` — `#3a40c4`): the active/pressed state of cobalt elements.
+- **On-Primary** (`{colors.on-primary}` — `#ffffff`): label colour on top of `{colors.primary}` surfaces.
 
 ### Surface
-- **Canvas** (`{colors.canvas}` — `#ffffff`): the default page background and card surface.
-- **Surface Soft** (`{colors.surface-soft}` — `#f7f7f7`): subtle elevation step for grouped configurator rows and inactive form fields.
-- **Surface Dark** (`{colors.surface-dark}` — `#000000`): the alternate canvas, used for hero bands, footer, and full-bleed storytelling sections.
-- **Surface Deep** (`{colors.surface-deep}` — `#111111`): a one-step-up elevation inside `{colors.surface-dark}` regions for inset cards and form panels.
-- **Hairline** (`{colors.hairline}` — `#f2f2f2`): the soft 1px divider between rows on white surfaces.
-- **Hairline Strong** (`{colors.hairline-strong}` — `#000000`): full-strength dividers on white, plus all card / button outlines.
-- **Divider Dark** (`{colors.divider-dark}` — `rgba(255,255,255,0.16)`): the corresponding low-contrast divider used inside `{colors.surface-dark}` regions.
+- **Canvas Light** (`{colors.canvas-light}` — `#ffffff`): the white catalogue mode for FAQ, download tiles, comparison tables.
+- **Canvas Dark** (`{colors.canvas-dark}` — `#000000`): the storytelling canvas — true black, never near-black.
+- **Surface Soft** (`{colors.surface-soft}` — `#f4f4f4`): a subtle off-white used on download tiles, soft buttons, and inset card groups inside white bands.
+- **Surface Card** (`{colors.surface-card}` — `#ffffff`): pure white card surface, used for feature cards in white-canvas regions.
+- **Surface Deep** (`{colors.surface-deep}` — `#0a0a0a`): a one-step-up dark surface for inset cards inside black-canvas regions.
+- **Surface Elevated** (`{colors.surface-elevated}` — `#16181a`): the planning-section card background — slightly luminous, lifts plan cards off the black canvas.
+- **Hairline Light** (`{colors.hairline-light}` — `#e2e2e7`): 1px dividers inside white bands.
+- **Hairline Dark** (`{colors.hairline-dark}` — `rgba(255,255,255,0.12)`): the corresponding low-contrast divider in dark regions.
+- **Hairline Strong** (`{colors.hairline-strong}` — `#191c1f`): structural full-strength dividers and the outline of light cards.
 
 ### Text
-- **Ink** (`{colors.ink}` — `#000000`): primary text colour on white surfaces. The same value also drives logos, icons, and outline borders — black is structural, not decorative.
-- **Body** (`{colors.body}` — `#222222`): secondary body text where pure black would feel too heavy in long paragraphs.
-- **Charcoal** (`{colors.charcoal}` — `#333333`): captions, metadata, and small labels.
-- **Mute** (`{colors.mute}` — `#666666`): supporting text and inactive nav labels.
-- **Ash** (`{colors.ash}` — `#8a8a8a`): placeholder text, disabled labels.
-- **Stone** (`{colors.stone}` — `#c4c4c4`): disabled-state foreground.
-- **On-Dark** (`{colors.on-dark}` — `#ffffff`): primary text on `{colors.surface-dark}` surfaces.
-- **On-Dark Mute** (`{colors.on-dark-mute}` — `rgba(255,255,255,0.72)`): secondary text in dark regions; preserves the brand's high-contrast feel without resorting to mid-grey.
+- **Ink** (`{colors.ink}` — `#191c1f`): primary text colour. Notably warmer than pure black, paired with the white canvas for body legibility.
+- **Body** (`{colors.body}` — `#1f2226`): long-form body where `{colors.ink}` would feel slightly too sharp.
+- **Charcoal** (`{colors.charcoal}` — `#3a3d40`): captions, secondary nav.
+- **Mute** (`{colors.mute}` — `#505a63`): supporting text.
+- **Ash** (`{colors.ash}` — `#5c5e60`): tertiary text, footer copy.
+- **Stone** (`{colors.stone}` — `#8d969e`): metadata, subtle captions.
+- **Faint** (`{colors.faint}` — `#c9c9cd`): disabled foreground, hairline replacements.
+- **On-Dark** (`{colors.on-dark}` — `#ffffff`): primary text on `{colors.canvas-dark}`.
+- **On-Dark Mute** (`{colors.on-dark-mute}` — `rgba(255,255,255,0.72)`): secondary text in dark regions.
 
 ### Semantic
-- **Error** (`{colors.error}` — `#be6464`): muted desaturated red used for inline form errors. Notably warmer than typical pure-red error states.
-- **Warning** (`{colors.warning}` — `#f0ad4e`): amber alert.
-- **Success** (`{colors.success}` — `#8dc572`): muted green confirmation.
-- **Info** (`{colors.info}` — `#337ab7`): a desaturated mid-blue used in informational chips.
-- **Link** (`{colors.link}` — `#0000ee`): the unstyled-anchor default kept for fallback inline text links — production links inherit `{colors.ink}` and rely on underline/weight rather than colour.
+- **Accent Teal** (`{colors.accent-teal}` — `#00a87e`): used in product mockup illustrations.
+- **Accent Light Blue** (`{colors.accent-light-blue}` — `#007bc2`): inline link colour in dark photo headers.
+- **Accent Blue Link** (`{colors.accent-blue-link}` — `#376cd5`): default inline link colour on white surfaces.
+- **Accent Light Green** (`{colors.accent-light-green}` — `#428619`): success / positive product callouts.
+- **Accent Green Text** (`{colors.accent-green-text}` — `#006400`): inline success text.
+- **Accent Yellow** (`{colors.accent-yellow}` — `#b09000`): caution / pending state in product mockups.
+- **Accent Warning** (`{colors.accent-warning}` — `#ec7e00`): full-saturation orange used in warning illustrations.
+- **Accent Pink** (`{colors.accent-pink}` — `#e61e49`): deep pink — used inside product photography and category iconography.
+- **Accent Danger** (`{colors.accent-danger}` — `#e23b4a`): destructive / error state.
+- **Accent Deep Red** (`{colors.accent-deep-red}` — `#8b0000`): inline error text.
+- **Accent Brown** (`{colors.accent-brown}` — `#936d62`): a single warm-neutral used in metals tier card chrome.
+- **Link** (`{colors.link}` — `#376cd5`): default inline link colour. Same as `{colors.accent-blue-link}`.
 
 ## Typography
 
 ### Font Family
 
-The entire system is set in **NouvelR**, Renault's proprietary display
-family, used across navigation, headlines, body, captions, and button
-labels. The family carries a slightly geometric, semi-condensed personality
-with tall x-heights and squared apexes that pair naturally with the diamond
-logomark.
+Revolut ships a two-family stack:
 
-When NouvelR cannot be licensed, suitable open-source substitutes include
-**Inter Tight**, **Manrope**, or **HK Grotesk Semi Condensed** — all share
-the geometric-with-warmth feel and adapt cleanly to weights 400 / 600 / 700.
-Tighten `lineHeight` on display sizes to ~0.95 to match the original; do not
-relax it.
+- **Aeonik Pro** — proprietary humanist sans-serif used for all display sizes (20px+) at weight 500. Carries the brand's editorial confidence; tightens dramatically with negative letter-spacing at large sizes.
+- **Inter** — open-source workhorse for body, button labels, captions, and metadata. Always at weight 400 or 600, with positive tracking (`0.16–0.24px`) on UI labels.
+
+When Aeonik Pro cannot be licensed, **Inter Display**, **General Sans**, or **Söhne** are credible substitutes — all share the warm geometric character. Apply -1% letter-spacing on display sizes to match the original tightness.
 
 ### Hierarchy
 
 | Token | Size | Weight | Line Height | Letter Spacing | Use |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 56px | 700 | 0.95 | 0 | Hero headlines, campaign titles ("E-TECH ELEKTRİKLİ", "REVOLUTION"). |
-| `{typography.display-lg}` | 40px | 700 | 0.95 | 0 | Secondary section titles. |
-| `{typography.display-md}` | 32px | 700 | 0.95 | 0 | Page-level H1 on sub-pages and configurator panels. |
-| `{typography.heading-lg}` | 24px | 700 | 0.95 | 0 | Section headers, card titles. |
-| `{typography.heading-md}` | 20px | 700 | 0.95 | 0 | Sub-section headers, prominent labels. |
-| `{typography.heading-sm}` | 18px | 700 | 1.0 | 0 | Tile titles, list group headers. |
-| `{typography.subtitle}` | 19.2px | 600 | 1.3 | 0 | Lead paragraphs, hero subtitles. |
-| `{typography.body-lg}` | 18px | 400 | 1.5 | 0 | Long-form body. |
-| `{typography.body-md}` | 16px | 400 | 1.4 | 0 | Default body and form fields. |
-| `{typography.body-sm}` | 14px | 400 | 1.57 | 0 | Captions, metadata. |
-| `{typography.button-lg}` | 16px | 700 | 1.0 | 0 | Large CTAs in hero bands. |
-| `{typography.button-md}` | 14.4px | 700 | 1.0 | 0.144px | Default button label across the system. |
-| `{typography.button-sm}` | 13px | 600 | 1.2 | 0.13px | Sub-nav pills, small in-card actions. |
-| `{typography.caption}` | 12px | 400 | 1.4 | 0 | Footer disclosure, regulatory text. |
-| `{typography.overline}` | 10px | 700 | 1.45 | 0 | Short uppercase labels above titles. |
+| `{typography.display-xxl}` | 136px | 500 | 1.0 | -2.72px | The flagship hero ("Banking & Beyond"). One per page. |
+| `{typography.display-xl}` | 80px | 500 | 1.0 | -0.8px | Section openers ("Join the 70+ million using Revolut"). |
+| `{typography.display-lg}` | 48px | 500 | 1.21 | -0.48px | Sub-section titles. |
+| `{typography.display-md}` | 40px | 500 | 1.2 | -0.4px | Feature card titles. |
+| `{typography.heading-lg}` | 32px | 500 | 1.19 | -0.32px | Plan card titles. |
+| `{typography.heading-md}` | 24px | 500 | 1.33 | 0 | Section sub-titles. |
+| `{typography.heading-sm}` | 20px | 500 | 1.4 | 0 | List headers, prominent labels. |
+| `{typography.body-lg}` | 18px | 400 | 1.56 | -0.09px | Marketing prose. |
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0.24px | Default body. |
+| `{typography.body-md-bold}` | 16px | 600 | 1.5 | 0.16px | Emphatic body. |
+| `{typography.body-sm}` | 14px | 400 | 1.43 | 0 | Captions, metadata. |
+| `{typography.button-lg}` | 20px | 500 | 1.4 | 0 | Hero CTAs (Aeonik Pro). |
+| `{typography.button-md}` | 16px | 600 | 1.5 | 0.24px | Default button label. |
+| `{typography.button-sm}` | 14px | 600 | 1.43 | 0 | Pill chips, sub-nav. |
+| `{typography.caption}` | 13px | 400 | 1.4 | 0 | Footer disclosure, regulatory text. |
+| `{typography.link-emph}` | 16px | 700 | 1.5 | 0.24px | Emphatic inline link in dark mode. |
 
 ### Principles
-- Display sizes always weight 700, always at `lineHeight: 0.95`. The tightness is what makes the brand feel confident rather than corporate.
-- Body copy stays at weight 400 — never 500. The contrast between body and display is part of the system.
-- Button labels carry a tiny positive letter-spacing (`0.144px` on `{typography.button-md}`) — almost imperceptible, but it adds the small bit of mechanical precision the brand wants on CTAs.
-- No italics, no script, no decorative ligatures.
+- Display sizes always run at weight 500 with `lineHeight: 1.0` (or 1.19–1.21 below 48px). The negative letter-spacing scales with size — bigger types tighten more.
+- Body Inter sits at weight 400 with positive tracking (`0.24px`) — the small spacing nudge makes UI labels feel slightly mechanical, fitting fintech precision.
+- Hero CTAs use the Aeonik Pro `{typography.button-lg}` variant; everything below the hero uses the Inter `{typography.button-md}`.
+- Inline links inside dark photo regions step up to weight 700 (`{typography.link-emph}`) so they hold contrast against the canvas without using the cobalt accent.
 
 ### Note on Font Substitutes
 
-NouvelR is licensed; substitutes (Inter Tight / Manrope / HK Grotesk Semi
-Condensed) preserve the geometric character but typically render with
-slightly looser line heights at display sizes — clamp display
-`lineHeight` to 0.95 explicitly to match the source.
+When Aeonik Pro is unavailable, clamp display `lineHeight` to 1.0 explicitly and apply -1% letter-spacing on display sizes. Inter Display, General Sans, or Söhne will read closest to the original. Inter is open-source and should be used directly.
 
 ## Layout
 
 ### Spacing System
-- **Base unit**: 4px, with the working scale built on multiples of 4 and 8.
-- **Tokens**: `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 20px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.xxxl}` 40px · `{spacing.section}` 80px.
-- Section padding (full-bleed band → next band): `{spacing.section}` (80px) on desktop, collapsing to `{spacing.xxxl}` (40px) on mobile.
-- Promo-tile internal padding: `{spacing.xxl}` (32px) all sides on desktop.
-- Configurator row vertical padding: `{spacing.xl}` (24px) top/bottom with hairline divider between rows.
+- **Base unit**: 4px, with the working scale on multiples of 4 / 8 / 16.
+- **Tokens**: `{spacing.xxs}` 4px · `{spacing.xs}` 6px · `{spacing.sm}` 8px · `{spacing.md}` 14px · `{spacing.lg}` 16px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.xxxl}` 48px · `{spacing.block}` 80px · `{spacing.section}` 88px · `{spacing.band}` 120px.
+- Section padding: `{spacing.section}` (88px) vertical between bands; `{spacing.band}` (120px) on the hero band and the closing planning section.
+- Card internal padding: `{spacing.xxl}` (32px) on `{component.feature-card-light}`, `{component.plan-card}`, `{component.feature-card-dark}`.
 
 ### Grid & Container
-- **Max content width** ≈ 1440px. Beyond that, content remains centred and the dark/light bands extend full-bleed.
-- **Promo grid** on the homepage: a 2-column tile grid on desktop, dropping to 1-up on mobile. Each tile is square-cornered (`{rounded.none}`) with the photography or solid colour as the background.
-- **Vehicle range grids**: 3 to 4 cars per row at desktop, collapsing 2-up at tablet and 1-up at small mobile.
-- **Configurator** uses a fixed left visualisation pane (~60% width) with a right-hand scrolling option list (~40% width) on desktop.
+- **Max content width** ≈ 1200px on body sections; hero bands run full-bleed.
+- **Plan grid**: 4-up plan cards on the home page, stacking 2-up at tablet and 1-up at small mobile.
+- **Feature grid**: 3-up at desktop, 2-up at tablet, 1-up at mobile.
+- **Product mockup bands**: a single full-width hero photo of a phone or card mockup, no surrounding chrome — the asset itself is the section.
 
 ### Whitespace Philosophy
-- Whitespace is structural, not decorative. Sections are separated by colour-blocking (white → black) rather than soft padding ramps.
-- Inside cards and configurator rows, padding is generous but never airy — the brand is mass-market, so density is acceptable.
-- Hairline `{colors.hairline}` dividers on white surfaces create the sense of catalogue precision; on dark surfaces, `{colors.divider-dark}` carries the same role.
+- Whitespace is generous and editorial — sections breathe at 88–120px so display headlines have room to register at 80–136px without feeling cramped.
+- Inside cards, padding stays at 32px so feature copy and plan tiers have a consistent rhythm.
+- Hairline `{colors.hairline-light}` dividers replace shadow on white surfaces; `{colors.hairline-dark}` carries the corresponding role in dark regions.
 
 ## Elevation & Depth
 
 | Level | Treatment | Use |
 |---|---|---|
-| 0 — flat | No shadow, no border | Default page surface, full-bleed bands. |
-| 1 — outline | 1px solid `{colors.hairline-strong}` or `{colors.hairline}` | Promo tiles on light, vehicle cards, configurator panels. |
-| 2 — colour-blocked elevation | Surface colour shift (e.g. `{colors.canvas}` card sitting inside a `{colors.surface-soft}` band) | Configurator detail cards, related-content rows. |
-| 3 — dark inversion | Card swaps to `{colors.surface-dark}` against a `{colors.canvas}` band | "Ticari araç" hero promo tiles, lifestyle storytelling cards. |
+| 0 — flat | No shadow, no border | Default canvas bands (light or dark), full-bleed hero. |
+| 1 — surface card | `{colors.surface-card}` (white) on `{colors.surface-soft}` band | Feature cards inside light bands. |
+| 2 — surface elevated dark | `{colors.surface-elevated}` (`#16181a`) on `{colors.canvas-dark}` | Plan cards inside the planning section. |
+| 3 — featured surface | `{colors.primary}` on `{colors.canvas-dark}` | Featured plan card (cobalt violet inversion). |
+| 4 — product mockup | Full-bleed photo asset | Hero phone / card / terminal mockup bands. |
 
-Drop shadows are extracted from the system but rarely visible on the marketing
-surfaces. When they appear, they are very subtle (~10% opacity, 2–4px blur)
-and used on floating elements like the configurator's sticky summary bar.
+The system has **no traditional drop-shadow language**. Surfaces register depth via colour-blocking (light → dark band switches) and surface-luminance shifts (`{colors.canvas-dark}` → `{colors.surface-elevated}`). Photography mockups carry their own depth from the asset itself.
 
 ### Decorative Depth
-- The R5 hero band uses an atmospheric mesh-gradient backdrop — purple-to-pink-to-yellow glow behind the car silhouette — that acts as the only true atmospheric depth in the system. Everywhere else, depth is structural (colour-blocking + outlines), not atmospheric.
-- E-TECH electric powertrain pages use a luminous magenta-to-violet gradient behind cutaway diagrams, reserved for the electric sub-brand.
+- **Product mockup hero bands** — the home page features a phone mockup full-bleed against `{colors.canvas-dark}`, with the device's own glow providing the only atmospheric depth. No additional gradients, no shadows.
+- **Featured plan card** — the cobalt-violet `{component.plan-card-featured}` sits inside the otherwise dark planning grid as a single saturated colour block, marking the recommended tier visually.
+- **Card metals tier** — the brand uses `{colors.accent-brown}` and a deep gradient on metals card mockups to signal premium without resorting to gold-on-black metallic effects.
 
 ## Shapes
 
@@ -420,127 +460,135 @@ and used on floating elements like the configurator's sticky summary bar.
 
 | Token | Value | Use |
 |---|---|---|
-| `{rounded.none}` | 0px | Tiles, vehicle cards, dividers, banner bands, full-bleed images. |
-| `{rounded.xs}` | 2px | Default buttons (primary yellow, secondary black, outline). |
-| `{rounded.sm}` | 3px | Tab panels, small chips. |
-| `{rounded.md}` | 4px | Form labels, inline tags. |
-| `{rounded.pill}` | 46px | Sub-nav pills, "yeni" / "NEW" badges, decorative carousel chips. |
-| `{rounded.full}` | 9999px | Configurator colour swatches, avatar dots. |
+| `{rounded.none}` | 0px | Hero bands, full-bleed sections, footer. |
+| `{rounded.sm}` | 8px | Inline tags, small chips. |
+| `{rounded.md}` | 12px | Form inputs, download tiles. |
+| `{rounded.lg}` | 20px | Feature cards, plan cards. |
+| `{rounded.xl}` | 28px | Product mockup containers. |
+| `{rounded.full}` | 9999px | Buttons, pills, badges, tabs. |
 
 ### Photography Geometry
-- Vehicle photography is **always square-cornered** (`{rounded.none}`). No rounded vehicle hero shots, no soft-edged car cards.
-- Aspect ratios cluster around **16:9** (hero bands), **1:1** (square promo tiles), and **4:3** (vehicle range cards). Lifestyle imagery sometimes runs **2:1 wide** for full-bleed bands.
-- Avatars and small profile cues — when present — use `{rounded.full}` circles to contrast with the otherwise square geometry.
+- Phone mockups: 9:19.5 (vertical) with `{rounded.xl}` corners on the device chrome.
+- Card mockups: 1.586:1 (credit-card aspect) with `{rounded.lg}` corners.
+- Terminal/POS mockups: 4:3 with `{rounded.xl}` corners and substantial padding around the device.
+- Lifestyle photography (rare): 16:9 with `{rounded.lg}` corners.
 
 ## Components
 
 ### Buttons
 
-**`button-primary`** — yellow CTA
-- Background `{colors.primary}`, label `{colors.on-primary}`, type `{typography.button-md}`, padding `14px 24px`, `rounded: {rounded.xs}`.
-- The single most important action on a page (e.g. "Hemen randevu al", "Hesapla", "Konfigüratörü başlat").
-- Pressed state lives in `button-primary-pressed` (background `{colors.primary-deep}`).
+**`button-primary`** — white CTA on dark
+- Background `{colors.canvas-light}`, label `{colors.canvas-dark}`, type `{typography.button-md}`, padding `14px 28px`, `rounded: {rounded.full}`, height 48px.
+- The brand's primary CTA, used on every dark hero band ("Choose your subscription", "Get started").
+- Pressed state lives in `button-primary-pressed` (background `{colors.faint}`).
 
-**`button-secondary-dark`** — solid black CTA
-- Background `{colors.surface-dark}`, label `{colors.on-dark}`, type `{typography.button-md}`, `rounded: {rounded.xs}`.
-- Equal-weight secondary action paired with `{component.button-primary}`, or the primary action when used on a yellow tile background.
+**`button-dark`** — dark CTA on light
+- Background `{colors.canvas-dark}`, label `{colors.on-dark}`, type `{typography.button-md}`, `rounded: {rounded.full}`.
+- The reverse-canvas equivalent of `{component.button-primary}` — used inside white catalogue bands.
 
-**`button-outline-dark`** — outlined CTA on light
-- Background `{colors.canvas}`, label `{colors.ink}`, 1px solid `{colors.hairline-strong}`, type `{typography.button-md}`, `rounded: {rounded.xs}`.
-- Tertiary action; appears alongside primary/secondary for "Detayları gör", "Modeller", etc.
+**`button-soft`** — soft surface CTA
+- Background `{colors.surface-soft}`, label `{colors.ink}`, type `{typography.button-md}`, `rounded: {rounded.full}`.
+- Tertiary action in white-canvas regions ("Learn more", "View FAQs").
 
-**`button-outline-light`** — outlined CTA on dark
-- Background `{colors.surface-dark}`, label `{colors.on-dark}`, 1px solid `{colors.on-dark}`, type `{typography.button-md}`, `rounded: {rounded.xs}`.
-- The dark-canvas counterpart to `{component.button-outline-dark}`.
+**`button-outline-light`** — outlined CTA on light
+- Background `{colors.canvas-light}`, label `{colors.ink}`, 1px solid `{colors.hairline-strong}`, type `{typography.button-md}`, `rounded: {rounded.full}`.
+- Secondary action when paired with `{component.button-dark}`.
 
-**`button-pill`** — sub-nav chip
-- Background `{colors.canvas}`, label `{colors.ink}`, 1px solid `{colors.hairline-strong}`, type `{typography.button-sm}`, `rounded: {rounded.pill}`, height 36px.
-- The only place the system uses a pill — for top-level filter chips ("Servis & randevu", "Sahiplik dönemi geçişi", "Kampanyalar") and configurator tab switches.
+**`button-outline-dark`** — outlined CTA on dark
+- Background `{colors.canvas-dark}`, label `{colors.on-dark}`, 1px solid `{colors.on-dark}`, type `{typography.button-md}`, `rounded: {rounded.full}`, padding `13px 27px`, height 48px.
+- Dark-canvas counterpart of `{component.button-outline-light}`; used inside dark hero bands as a tertiary action when paired with `{component.button-primary}`.
 
-**`button-icon-square`** — small icon button
-- Background `{colors.canvas}`, 1px solid `{colors.hairline-strong}`, `rounded: {rounded.xs}`, 40×40px square.
-- Carousel arrows, share, language switcher.
+**`button-pill-sm`** — small pill chip
+- Background `{colors.surface-soft}`, label `{colors.ink}`, type `{typography.button-sm}`, `rounded: {rounded.full}`, padding `8px 16px`, height 36px.
+- Sub-nav chips, filter pills.
 
 ### Cards & Containers
 
-**`promo-tile-light`** — white promo tile
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.heading-lg}`, padding `{spacing.xxl}`, `rounded: {rounded.none}`.
-- Used in the homepage 2-up grid for "Hybrid araç modelleri", "binek araç satış kampanyaları" tiles.
+**`hero-band-dark`** — full-bleed dark hero
+- Background `{colors.canvas-dark}`, text `{colors.on-dark}`, type `{typography.display-xxl}` for the title, padding `{spacing.section}` (88px) vertical, `rounded: {rounded.none}`.
+- Used only on the home page hero band.
 
-**`promo-tile-dark`** — black promo tile
-- Background `{colors.surface-dark}`, text `{colors.on-dark}`, type `{typography.heading-lg}`, padding `{spacing.xxl}`, `rounded: {rounded.none}`.
-- Lifestyle / commercial-vehicle storytelling tiles ("ticari araç satış kampanyaları").
+**`hero-band-photo`** — photo-led hero
+- Background `{colors.canvas-dark}` with full-bleed product photography, text `{colors.on-dark}`, type `{typography.display-xl}`, `rounded: {rounded.none}`.
+- Used on product pages — phone or card mockup as the full-band canvas.
 
-**`promo-tile-yellow`** — accent promo tile
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.heading-lg}`, padding `{spacing.xxl}`, `rounded: {rounded.none}`.
-- The single "PARLAK SARI" / "Sunlight Yellow" attention tile that anchors a campaign band. Reserved — usually one per page maximum.
+**`feature-card-light`** — feature card on white
+- Background `{colors.surface-card}`, text `{colors.ink}`, 1px solid `{colors.hairline-light}`, type `{typography.body-md}`, `rounded: {rounded.lg}`, padding `{spacing.xxl}` (32px).
+- Used in white catalogue bands for feature comparisons.
 
-**`vehicle-card`** — car listing card
-- Background `{colors.canvas}`, full-bleed product photography on top, text below, `rounded: {rounded.none}`, no outer border.
-- Includes vehicle name (`{typography.heading-md}`), variant subtitle (`{typography.body-sm}`), and a single trailing arrow icon.
+**`feature-card-dark`** — feature card on dark
+- Background `{colors.surface-elevated}`, text `{colors.on-dark}`, type `{typography.body-md}`, `rounded: {rounded.lg}`, padding `{spacing.xxl}`.
+- Used inside dark storytelling sections.
 
-**`hero-banner`** — full-bleed hero
-- Background `{colors.surface-dark}` with full-bleed photo or atmospheric gradient, content stacked left, type `{typography.display-xl}` for the title.
-- "SCENIC E-TECH ELEKTRİKLİ" hero on the homepage.
+**`plan-card`** — subscription plan card
+- Background `{colors.surface-elevated}`, text `{colors.on-dark}`, type `{typography.body-md}`, `rounded: {rounded.lg}`, padding `{spacing.xxl}` (32px).
+- Plan name in `{typography.heading-lg}` ("Standard", "Plus", "Premium", "Metal", "Ultra").
+
+**`plan-card-featured`** — featured plan card
+- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.body-md}`, `rounded: {rounded.lg}`, padding `{spacing.xxl}`.
+- Cobalt-violet inversion of `{component.plan-card}` — used on the recommended tier.
+
+**`product-mockup`** — full-bleed product asset
+- Background `{colors.canvas-dark}`, the asset itself fills the band, `rounded: {rounded.xl}` on the device chrome.
+- Phone, card, and terminal mockups — no caption overlay, no surrounding chrome.
+
+**`download-tile`** — app store download tile
+- Background `{colors.surface-soft}`, text `{colors.ink}`, type `{typography.body-sm}`, `rounded: {rounded.md}`, padding `12px 20px`, height 56px.
+- App Store + Google Play download buttons, side-by-side.
 
 ### Inputs & Forms
 
 **`text-input`** — default input
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-md}`, 1px bottom border `{colors.hairline-strong}`, `rounded: {rounded.none}`, padding `{spacing.sm} {spacing.md}`, height 48px.
-- Inputs intentionally minimal — borderless on top and sides, single hairline at the bottom — keeping the catalogue feel.
-
-### Configurator
-
-**`configurator-row`** — option list row
-- Background `{colors.canvas}`, separator hairline `{colors.hairline}` between rows, padding `{spacing.xl}` top/bottom, type `{typography.body-md}`.
-- Right-side scrolling list on the configurator: "kasa tipi", "motor seçimi", "versiyon seçimi", "renk seçenekleri", etc.
-
-**`configurator-swatch`** — circular colour pick
-- Background `{colors.surface-soft}` (or the actual car colour), `rounded: {rounded.full}`, 56×56px.
-- Used for paint colour selection. Active state adds a 1px solid `{colors.hairline-strong}` ring.
+- Background `{colors.canvas-light}`, text `{colors.ink}`, type `{typography.body-md}`, 1px solid `{colors.hairline-light}`, `rounded: {rounded.md}`, padding `14px 16px`, height 56px.
+- Generous height for fintech accessibility — comfortably exceeds WCAG AAA touch target.
 
 ### Navigation
 
 **`nav-bar`** — top nav (desktop)
-- Background `{colors.canvas}`, type `{typography.button-md}`, height 60px, hairline `{colors.hairline}` bottom border.
-- Left: diamond logomark. Centre: top-level nav ("Modeller", "Hizmetler", "Renault Yaşamı", "MyRenault"). Right: language switcher + login icon.
+- Background `{colors.canvas-dark}`, text `{colors.on-dark}`, type `{typography.button-md}`, height 64px.
+- Left: wordmark logo. Centre: top-level nav ("Personal", "Business", "Company"). Right: language switcher + "Log in" + `{component.button-primary}`.
 
 **`nav-bar`** (mobile)
-- Same height 60px, collapses centre nav into a hamburger icon. Logo stays left, login stays right.
+- Same height 64px, collapses centre nav into a hamburger icon. Logo stays left, sign-in CTA stays right.
 
-**`sub-nav-pill`** — pill-style sub-nav
-- Pill chips set in a horizontal scroll bar between hero and content body (e.g. "Servis & randevu", "Sahiplik dönemi geçişi", "Kampanyalar"), `{component.button-pill}` styling.
+**`sub-nav-pill`** — sub-nav chip
+- Pill chips set in a horizontal row inside dark sections (e.g. "Personal", "Business", "Premium"), `{component.sub-nav-pill}` styling.
 
 ### Signature Components
 
-**`badge-new`** — "yeni" badge
-- Background `{colors.primary}`, label `{colors.on-primary}`, type `{typography.button-md}`, `rounded: {rounded.full}`, padding `6px 14px`.
-- Anchored on the bottom-left of new vehicle cards.
+**`badge-tag`** — neutral tag
+- Background `{colors.surface-soft}`, text `{colors.ink}`, type `{typography.caption}`, `rounded: {rounded.full}`, padding `4px 12px`.
+- Inline tags inside feature cards.
+
+**`badge-feature`** — feature highlight badge
+- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.caption}`, `rounded: {rounded.full}`, padding `4px 12px`.
+- "New", "Most popular" badges anchored on plan cards.
 
 **`footer`** — global footer
-- Background `{colors.surface-dark}`, text `{colors.on-dark}`, type `{typography.body-sm}`, padding `64px 24px`.
-- Three-column legal/quick-links/locale grid above a single-line copyright row separated by `{colors.divider-dark}`.
+- Background `{colors.canvas-dark}`, text `{colors.on-dark-mute}`, type `{typography.body-sm}`, `rounded: {rounded.none}`, padding `80px 24px`.
+- Multi-column quick-links grid above a copyright + regulatory disclosure block separated by `{colors.divider-soft}`.
 
 ## Do's and Don'ts
 
 ### Do
-- Reserve `{colors.primary}` exclusively for primary CTAs, "yeni"/"NEW" badges, and at most one accent promo tile per band — `{component.promo-tile-yellow}` is intentionally rare.
-- Pair `{colors.primary}` only with `{colors.on-primary}` text. Yellow + white is forbidden.
-- Set everything in **NouvelR** — no secondary serif, no script, no decorative italic.
-- Hold display headlines at `{typography.display-xl}` weight 700 with `lineHeight: 0.95` so they stack tightly on multi-line wraps.
-- Use `{rounded.xs}` (2px) on every standard button — the near-flat corner is part of the brand.
-- Switch full bands between `{colors.canvas}` and `{colors.surface-dark}` for storytelling rhythm. Avoid mid-greys as section backgrounds.
-- Show vehicle photography full-bleed inside `{component.vehicle-card}` with copy stacked beneath, never overlaid.
-- Use `{component.sub-nav-pill}` (`{rounded.pill}`) only for sub-nav and small filter rows — never for primary CTAs.
+- Switch full bands between `{colors.canvas-dark}` (storytelling) and `{colors.canvas-light}` (catalogue). The two-mode rhythm is core.
+- Use `{component.button-primary}` (white pill on dark) as the primary CTA on every dark hero band. It's the brand's loudest action.
+- Reserve `{colors.primary}` for the featured plan card and the brand wordmark — the cobalt should feel like a deliberate stamp, not a colour theme.
+- Set hero headlines in **Aeonik Pro 500** at 80–136px with `lineHeight: 1.0` and large negative letter-spacing.
+- Use **Inter** for body, button labels, captions — never substitute Aeonik Pro for body type.
+- Apply `{rounded.full}` to every button and pill; `{rounded.lg}` (20px) to feature and plan cards; `{rounded.md}` (12px) to inputs.
+- Show product mockups full-bleed inside dark sections — the asset IS the section.
+- Use the wide accent palette (`{colors.accent-teal}`, `{colors.accent-pink}`, `{colors.accent-light-green}`, etc.) inside product illustrations and iconography only.
 
 ### Don't
-- Don't introduce a secondary accent colour. Yellow is the only brand accent; semantic colours (`{colors.error}`, `{colors.success}`, `{colors.warning}`) are functional, not decorative.
-- Don't round vehicle cards or promo tiles. Square-cornered photography is core to the brand expression.
-- Don't soften body weights to 500 or 600 — the system relies on the 400 / 700 contrast.
-- Don't apply `{colors.primary}` to body text or large surfaces beyond the single accent tile per band.
-- Don't add atmospheric gradient washes outside the dedicated R5 / E-TECH hero contexts.
-- Don't pair light grey text on white. Body text steps through `{colors.body}`, `{colors.charcoal}`, `{colors.mute}` — `{colors.ash}` and `{colors.stone}` are reserved for placeholders and disabled states.
-- Don't add drop shadows to vehicle cards or promo tiles — the system is shadow-free at the catalogue level.
+- Don't use accent colours (`{colors.accent-teal}`, `{colors.accent-pink}`, etc.) as button surfaces. They live inside illustrations only.
+- Don't use a near-black canvas. The brand is `#000000`, not `#0a0a0a`.
+- Don't pair white text with cobalt violet inside body content — `{colors.primary}` is for the featured plan card surface, not large prose.
+- Don't add drop shadows on cards. Elevation is canvas + surface-luminance shifts.
+- Don't introduce a secondary brand colour. Cobalt violet is the only brand stamp.
+- Don't loosen Aeonik Pro `lineHeight` past 1.0 on display sizes. Tight stacking is structural.
+- Don't bump body Inter to weight 500. Use 400 (default) or 600 (emphatic) — never the in-between.
+- Don't pair `{colors.canvas-dark}` with another dark surface beyond `{colors.surface-elevated}`. The surface ladder has only two dark steps.
 
 ## Responsive Behavior
 
@@ -548,42 +596,41 @@ and used on floating elements like the configurator's sticky summary bar.
 
 | Name | Width | Key Changes |
 |---|---|---|
-| Desktop XL | ≥ 1440px | Full max-width container, 3–4 column vehicle grid, 2-up promo tile grid. |
-| Desktop | 1280–1439px | Same layout, container shrinks to viewport with `{spacing.xl}` side padding. |
-| Tablet Large | 1024–1279px | Vehicle grid drops to 3-up, configurator left/right panes resize to 55/45. |
-| Tablet | 768–1023px | Promo tile grid collapses to 2-up, sub-nav pills become horizontal scroll. |
-| Mobile Large | 426–767px | Vehicle grid 2-up, configurator switches to stacked panes (visualisation on top, options below), nav collapses to hamburger. |
-| Mobile | ≤ 425px | All grids 1-up, hero `{typography.display-xl}` clamps to ~40px, section padding `{spacing.section}` collapses to `{spacing.xxxl}`. |
+| Desktop XL | ≥ 1440px | 4-up plan grid, full-bleed product mockup bands, max content 1200. |
+| Desktop | 1280–1439px | Container shrinks; xl side padding. |
+| Tablet Large | 1024–1279px | Plan grid 4-up; feature grid 3-up. |
+| Tablet | 768–1023px | Plan grid 2-up; feature grid 2-up. |
+| Mobile Large | 426–767px | Plan grid 1-up; feature grid 1-up; nav collapses to hamburger; hero `display-xxl` clamps to 64px. |
+| Mobile | ≤ 425px | All grids 1-up; hero clamps to 48px; section padding `{spacing.section}` collapses to 64px. |
 
 ### Touch Targets
-- All buttons ship at minimum 44×44px on mobile; default `{component.button-primary}` is 48px tall, comfortably exceeding WCAG AAA.
-- `{component.sub-nav-pill}` (36px) is bumped to 40px tall on mobile via increased vertical padding.
-- `{component.button-icon-square}` (40px) sits at the WCAG AA minimum and remains tappable, but should grow to 44px when used as a primary navigation control.
+- All buttons ship at minimum 48px tall — comfortably exceeds WCAG AAA (44px). Default `{component.button-primary}` is 48px.
+- `{component.text-input}` is 56px tall — fintech-grade accessibility.
+- `{component.button-pill-sm}` (36px) is bumped to 44px on mobile via padding adjustment.
 
 ### Collapsing Strategy
-- Top-level nav collapses to hamburger at < 1024px; the logo and login icon stay anchored.
-- 2-up promo grid collapses to 1-up at < 768px; tile padding shrinks from `{spacing.xxl}` to `{spacing.lg}`.
-- Configurator switches from side-by-side to stacked at < 1024px, with the visualisation pinned to the top of the viewport on scroll.
-- Display headlines clamp: `{typography.display-xl}` 56px → 40px → 32px across the breakpoint ladder.
+- Top-level nav collapses to hamburger at < 1024px; the wordmark and `{component.button-primary}` stay anchored.
+- Hero `{typography.display-xxl}` clamps: 136px → 80px → 64px → 48px across the breakpoint ladder.
+- Plan grid steps from 4-up to 2-up at < 1024px to 1-up at < 768px.
+- Product mockup bands maintain full-bleed at every breakpoint; the asset crops inward rather than letterboxing.
 - Sub-nav pills convert from a wrap row to a horizontal scroll-rail at < 768px.
 
 ### Image Behavior
-- Vehicle photography is served at 1.5× and 2× DPR; below 768px, the system swaps to a portrait-oriented composition where art direction allows.
-- Hero atmospheric gradients (R5, E-TECH) load lazily after primary content; they are not blocking.
-- Lifestyle / commercial photography in `{component.promo-tile-dark}` keeps the same 16:9 framing across breakpoints, cropping inward rather than letterboxing.
+- Phone and card mockups are served at 1.5× and 2× DPR; below 768px the system swaps to a smaller hero crop.
+- Product photography retains its own atmospheric lighting at every breakpoint — no responsive variant assets.
 
 ## Iteration Guide
 
-1. Focus on ONE component at a time. Most components share `{rounded.xs}`, `{colors.canvas}` / `{colors.surface-dark}`, and NouvelR — only the role-specific tokens (`{colors.primary}`, `{component.promo-tile-yellow}`) shift between variants.
-2. Reference component names and tokens directly (`{colors.primary}`, `{component.button-primary-pressed}`, `{rounded.pill}`) — do not paraphrase.
-3. Run `npx @google/design.md lint DESIGN.md` after edits; the orphaned-tokens warning will catch unused entries before they ship.
-4. Add new variants as separate entries (`-pressed`, `-disabled`, `-outline`) — do not bury them in prose.
-5. Default body type to `{typography.body-md}`; reach for `{typography.subtitle}` only on hero subtitles and lead paragraphs.
-6. Keep `{colors.primary}` scarce — if more than one yellow element appears per viewport, ask whether one of them should drop to `{colors.surface-dark}` or `{colors.canvas}` instead.
+1. Focus on ONE component at a time. Most surfaces share the `{colors.canvas-dark}` / `{colors.canvas-light}` pair with `{rounded.full}` for buttons and `{rounded.lg}` for cards.
+2. Reference component names and tokens directly (`{colors.primary}`, `{component.plan-card-featured}`, `{rounded.lg}`) — do not paraphrase.
+3. Run `npx @google/design.md lint DESIGN.md` after edits; orphaned-tokens warnings will catch unused entries.
+4. Add new variants as separate entries (`-pressed`, `-featured`, `-disabled`) — do not bury them in prose.
+5. Default body type to `{typography.body-md}` (Inter 400 with positive tracking); reach for `{typography.body-md-bold}` only on emphasis.
+6. Keep `{colors.primary}` scarce — if more than one cobalt-violet element appears per viewport, ask whether one should drop to `{component.plan-card}` (`{colors.surface-elevated}`) instead.
 
 ## Known Gaps
 
-- Active/pressed visual states are not consistently observable in static surfaces; `button-primary-pressed` documents the extracted darkened-yellow value, but no other component has a pressed variant promoted to the YAML.
-- Drop-shadow values exist in the extracted tokens but are rarely surfaced visually; only the configurator's sticky summary bar uses them on the captured pages.
-- The MyRenault application surfaces (logged-in product) are out of scope for this extraction — only the public marketing canvas is documented.
-- Form-field focus styling is not extracted; the system likely relies on a thicker bottom border at `{colors.ink}`, but this is not visually confirmed on the captured pages.
+- Pressed/active visual states are documented for `button-primary-pressed` only; other components rely on focus-ring (browser default) for interactive feedback.
+- Logged-in app surfaces (transactions, transfers, account settings) are out of scope — only the public marketing canvas is documented.
+- The wide accent palette (`{colors.accent-teal}` through `{colors.accent-brown}`) is captured from the extracted token set, but exact usage inside product illustrations varies per market and product line; document per-illustration rather than as system buttons.
+- Mobile-app screenshot art direction (phone bezels, status bars) is product-photography territory and not standardised as design tokens.

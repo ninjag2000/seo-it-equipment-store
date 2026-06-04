@@ -127,7 +127,7 @@ export function productJsonLd(product) {
       "@type": "Offer",
       availability: "https://schema.org/PreOrder",
       priceCurrency: "USD",
-      price: "0",
+      price: String(product.priceUsd || 0),
       url: absoluteUrl(productUrl(product)),
     },
   };

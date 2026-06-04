@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Datacenter infrastructure">
+  <rect width="640" height="480" fill="#f4f4f4"/>
+  <rect x="112" y="84" width="156" height="312" rx="20" fill="#101218"/>
+  <rect x="294" y="84" width="156" height="312" rx="20" fill="#20242d"/>
+  <g fill="#494fdf"><rect x="142" y="124" width="96" height="18" rx="4"/><rect x="142" y="170" width="96" height="18" rx="4"/><rect x="324" y="124" width="96" height="18" rx="4"/><rect x="324" y="170" width="96" height="18" rx="4"/></g>
+  <path d="M474 124h54v226h-54" fill="none" stroke="#00a87e" stroke-width="18" stroke-linecap="round"/>
+</svg>

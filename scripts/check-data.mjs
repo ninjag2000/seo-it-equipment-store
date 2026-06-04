@@ -4,7 +4,7 @@ import brands from "../src/data/brands.json" with { type: "json" };
 import categoryBrands from "../src/data/categoryBrands.json" with { type: "json" };
 
 const problems = [];
-if (products.length !== 5000) problems.push(`Expected 5000 products, got ${products.length}`);
+if (products.length !== 2000) problems.push(`Expected 2000 products, got ${products.length}`);
 if (!categories.length) problems.push("No categories generated");
 if (!brands.length) problems.push("No brands generated");
 if (!categoryBrands.length) problems.push("No category-brand pages generated");

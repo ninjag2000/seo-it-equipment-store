@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Cooling infrastructure">
+  <rect width="640" height="480" fill="#f4f4f4"/>
+  <rect x="128" y="100" width="384" height="280" rx="30" fill="#101218"/>
+  <circle cx="320" cy="240" r="92" fill="#20242d"/>
+  <path d="M320 148c44 34 42 72 0 92-44-34-42-72 0-92zM412 240c-34 44-72 42-92 0 34-44 72-42 92 0zM320 332c-44-34-42-72 0-92 44 34 42 72 0 92zM228 240c34-44 72-42 92 0-34 44-72 42-92 0z" fill="#00a87e"/>
+  <circle cx="320" cy="240" r="20" fill="#494fdf"/>
+</svg>

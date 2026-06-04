@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="AI GPU server">
+  <rect width="640" height="480" fill="#f4f4f4"/>
+  <rect x="78" y="132" width="484" height="216" rx="28" fill="#101218"/>
+  <rect x="112" y="168" width="416" height="52" rx="10" fill="#252a35"/>
+  <rect x="112" y="252" width="416" height="52" rx="10" fill="#252a35"/>
+  <g fill="#494fdf"><rect x="138" y="181" width="88" height="26" rx="6"/><rect x="138" y="265" width="88" height="26" rx="6"/></g>
+  <g fill="#00a87e"><circle cx="470" cy="194" r="9"/><circle cx="500" cy="194" r="9"/><circle cx="470" cy="278" r="9"/><circle cx="500" cy="278" r="9"/></g>
+  <path d="M86 366h468" stroke="#494fdf" stroke-width="18" stroke-linecap="round"/>
+</svg>

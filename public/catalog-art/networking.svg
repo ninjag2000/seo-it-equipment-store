@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Networking equipment">
+  <rect width="640" height="480" fill="#f4f4f4"/>
+  <rect x="92" y="178" width="456" height="124" rx="22" fill="#0a0a0a"/>
+  <g fill="#494fdf"><rect x="126" y="216" width="44" height="28" rx="5"/><rect x="186" y="216" width="44" height="28" rx="5"/><rect x="246" y="216" width="44" height="28" rx="5"/><rect x="306" y="216" width="44" height="28" rx="5"/></g>
+  <g fill="#00a87e"><circle cx="430" cy="230" r="9"/><circle cx="462" cy="230" r="9"/><circle cx="494" cy="230" r="9"/></g>
+  <path d="M138 342h364" stroke="#494fdf" stroke-width="18" stroke-linecap="round"/>
+</svg>

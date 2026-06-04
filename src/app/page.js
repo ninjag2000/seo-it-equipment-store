@@ -12,11 +12,17 @@ export default function HomePage() {
       <section className="hero">
         <div className="container hero-grid">
           <div>
-            <div className="eyebrow">B2B-каталог IT-оборудования под заказ</div>
-            <h1>Серверы, NVIDIA GPU, UPS и комплектующие для поставок в РФ и РБ</h1>
-            <p className="lead">Каталог на основе 5000 востребованных позиций: серверные платформы, ускорители, процессоры, сетевое оборудование, блоки питания, ИБП, spare parts и аксессуары.</p>
+            <div className="eyebrow">B2B-каталог IT-оборудования и запчастей</div>
+            <h1>AI-серверы, storage, сети и spare parts для поставок под заказ</h1>
+            <p className="lead">
+              Новый каталог на основе 2000 позиций: premium-оборудование от $50K,
+              серверные запчасти, storage FRU, сетевые модули, кабели, блоки
+              питания, UPS, лицензии и сервисные комплекты.
+            </p>
             <div className="actions">
-              <Link className="button primary" href="/catalog">Открыть каталог <ArrowRight size={18} aria-hidden="true" /></Link>
+              <Link className="button primary" href="/catalog">
+                Открыть каталог <ArrowRight size={18} aria-hidden="true" />
+              </Link>
               <Link className="button" href="/request">Запросить поставку</Link>
             </div>
           </div>
@@ -27,12 +33,12 @@ export default function HomePage() {
             </div>
             <div className="metric-grid">
               <div className="metric"><strong>{stats.productCount}</strong><span>товаров</span></div>
-              <div className="metric"><strong>{stats.categoryCount}</strong><span>категории</span></div>
+              <div className="metric"><strong>{stats.categoryCount}</strong><span>категорий</span></div>
               <div className="metric"><strong>{stats.brandCount}</strong><span>бренда</span></div>
-              <div className="metric"><strong>{stats.categoryBrandCount}</strong><span>SEO-связок</span></div>
+              <div className="metric"><strong>{stats.categoryBrandCount}</strong><span>связок</span></div>
             </div>
             <div className="hero-panel-foot">
-              <span>Серверы, GPU, питание, сети и сервисные компоненты</span>
+              <span>Premium-системы, комплектующие, FRU, power, storage, сети и сервисный запас</span>
             </div>
           </div>
         </div>
@@ -43,10 +49,10 @@ export default function HomePage() {
           <h2>Ключевые направления</h2>
           <div className="grid">
             {[
-              ["NVIDIA и GPU", "Ускорители, DGX, серверы AI-инфраструктуры", "/brand/nvidia", Database],
-              ["Серверное оборудование", "Rack, blade, compute, storage и платформы ЦОД", "/catalog/server-equipment-oem-nvidia-servers", Server],
-              ["UPS и питание", "ИБП, блоки питания, PDU и энергетический резерв", "/catalog/power-equipment-rackmount-ups-1-10kva", Zap],
-              ["Запчасти и FRU", "Модули, кабели, вентиляторы, rails, kits", "/catalog/spare-parts-and-accessories-dell-drive-backplanes", ShieldCheck],
+              ["NVIDIA и GPU", "DGX, HGX, B200/H200/H100, RTX PRO и AI-rack конфигурации", "/brand/nvidia", Database],
+              ["Серверы и AI/HPC", "GPU-серверы, rack systems, modular infrastructure и mission-critical платформы", "/catalog/ai-gpu-server", Server],
+              ["Storage и backup", "Enterprise storage, NAS, AI data platform, backup appliances и tape libraries", "/catalog/enterprise-storage", Zap],
+              ["Запчасти и FRU", "SSD, DIMM, PSU, fans, rails, optics, NIC, лицензии и service kits", "/catalog/server-spare-parts", ShieldCheck],
             ].map(([title, text, href, Icon]) => (
               <Link className="card card-body" href={href} key={title}>
                 <Icon size={24} aria-hidden="true" />

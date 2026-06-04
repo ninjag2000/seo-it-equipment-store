@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Security appliance">
+  <rect width="640" height="480" fill="#f4f4f4"/>
+  <path d="M320 70l178 70v112c0 104-78 158-178 188-100-30-178-84-178-188V140l178-70z" fill="#101218"/>
+  <path d="M320 112l118 46v84c0 70-48 110-118 134-70-24-118-64-118-134v-84l118-46z" fill="#494fdf"/>
+  <path d="M270 242l36 36 76-92" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

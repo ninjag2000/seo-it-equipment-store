@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Backup appliance">
+  <rect width="640" height="480" fill="#f4f4f4"/>
+  <rect x="122" y="118" width="396" height="244" rx="28" fill="#12151c"/>
+  <path d="M230 242a90 90 0 11154 64" fill="none" stroke="#494fdf" stroke-width="26" stroke-linecap="round"/>
+  <path d="M382 306h-70v-70" fill="none" stroke="#00a87e" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 392h300" stroke="#191c1f" stroke-width="16" stroke-linecap="round"/>
+</svg>

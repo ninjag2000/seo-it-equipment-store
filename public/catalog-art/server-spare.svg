@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Server spare parts">
+  <rect width="640" height="480" fill="#f4f4f4"/>
+  <rect x="126" y="150" width="388" height="180" rx="26" fill="#101218"/>
+  <rect x="164" y="188" width="126" height="104" rx="14" fill="#494fdf"/>
+  <path d="M340 194h102M340 232h102M340 270h70" stroke="#00a87e" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="227" cy="240" r="22" fill="#f4f4f4"/>
+</svg>

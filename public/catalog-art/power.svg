@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Power equipment">
+  <rect width="640" height="480" fill="#f4f4f4"/>
+  <rect x="170" y="92" width="300" height="296" rx="30" fill="#101218"/>
+  <path d="M344 126l-92 130h72l-38 100 104-140h-76l30-90z" fill="#ec7e00"/>
+  <g fill="#494fdf"><circle cx="228" cy="332" r="10"/><circle cx="260" cy="332" r="10"/><circle cx="292" cy="332" r="10"/></g>
+</svg>

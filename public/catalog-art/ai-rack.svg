@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="AI rack">
+  <rect width="640" height="480" fill="#f4f4f4"/>
+  <rect x="170" y="64" width="300" height="352" rx="24" fill="#0a0a0a"/>
+  <g fill="#20242d"><rect x="204" y="100" width="232" height="44" rx="8"/><rect x="204" y="162" width="232" height="44" rx="8"/><rect x="204" y="224" width="232" height="44" rx="8"/><rect x="204" y="286" width="232" height="44" rx="8"/></g>
+  <g fill="#4f55f1"><rect x="224" y="114" width="72" height="16" rx="4"/><rect x="224" y="176" width="72" height="16" rx="4"/><rect x="224" y="238" width="72" height="16" rx="4"/><rect x="224" y="300" width="72" height="16" rx="4"/></g>
+  <path d="M114 386h412" stroke="#00a87e" stroke-width="22" stroke-linecap="round"/>
+</svg>

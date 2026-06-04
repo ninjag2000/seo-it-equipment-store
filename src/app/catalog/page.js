@@ -3,8 +3,8 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { absoluteUrl, breadcrumbJsonLd, categories, itemListJsonLd, jsonLdScript, products, topProducts, brands } from "@/lib/catalog";
 
 export const metadata = {
-  title: "Каталог IT-оборудования под заказ",
-  description: "5000 позиций: серверы, GPU, UPS, блоки питания, сетевое оборудование, spare parts и аксессуары для поставок в РФ/РБ.",
+  title: "Каталог IT-оборудования и запчастей под заказ",
+  description: "2000 позиций: AI/GPU-серверы, storage, networking, UPS, power, spare parts, FRU, кабели, лицензии и сервисные комплекты для поставок в РФ/РБ.",
   alternates: { canonical: absoluteUrl("/catalog") },
 };
 
@@ -26,7 +26,11 @@ export default async function CatalogPage({ searchParams }) {
             <span className="nowrap">IT-оборудования</span>{" "}
             <span>под заказ</span>
           </h1>
-          <p className="lead">Серверы, GPU, процессоры, сетевое оборудование, ИБП, блоки питания, комплектующие и сервисные запасные части. Цены уточняются по заявке.</p>
+          <p className="lead">
+            AI-серверы, GPU, storage, networking, UPS, блоки питания, FRU,
+            кабели, лицензии и сервисные запчасти. Цены ориентировочные и
+            уточняются по заявке.
+          </p>
         </div>
       </section>
       <section className="section">
