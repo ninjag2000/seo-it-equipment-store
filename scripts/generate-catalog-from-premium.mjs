@@ -95,6 +95,69 @@ const CATEGORY_IMAGES = [
   ["AI Workstation", "/catalog-art/ai-gpu-server.svg"],
 ];
 
+const PRODUCT_PHOTO_RULES = [
+  {
+    pattern: /dell.*(poweredge|integrated rack|xe9680|ai rack)|poweredge/i,
+    photoUrl: "/product-images/dell-poweredge-xe9680l.jpg",
+    imageSource: "local_official_manual_photo: Dell PowerEdge rack server front view",
+  },
+  {
+    pattern: /dell.*(r7725|r770|r760|r660)/i,
+    photoUrl: "/product-images/dell-poweredge-r7725.jpg",
+    imageSource: "local_official_manual_photo: Dell PowerEdge R-series server",
+  },
+  {
+    pattern: /nvidia.*dgx superpod|dgx superpod|dgx basepod/i,
+    photoUrl: "https://www.nvidia.com/content/dam/en-zz/Solutions/gtcs22/dgx-superpod/dgx-superpod-1-og.jpg",
+    imageSource: "official_product_page: https://www.nvidia.com/en-us/data-center/dgx-superpod/",
+  },
+  {
+    pattern: /nvidia.*dgx.*(gb300|b300|gb200|b200|h200)/i,
+    photoUrl: "https://www.nvidia.com/content/nvidiaGDC/us/en_US/data-center/dgx-superpod/_jcr_content/root/responsivegrid/nv_container_604995544/nv_container_copy/nv_teaser_copy_copy__699690729.coreimg.jpeg/1771919507330/dgx-vera-rubin-nvl72-1.jpeg",
+    imageSource: "official_product_page: https://www.nvidia.com/en-us/data-center/dgx-superpod/",
+  },
+  {
+    pattern: /pure storage.*(flashblade|blade|flasharray|directflash|evergreen)|flashblade|flasharray/i,
+    photoUrl: "https://www.everpuredata.com/content/dam/purestorage/2026/og/unstructured-data-storage-fb-og.jpg.imgw.720.720.jpg",
+    imageSource: "official_product_page: https://www.everpuredata.com/products/unstructured-data-storage.html",
+  },
+  {
+    pattern: /cisco.*(nexus|9364|9508|9808)|nexus/i,
+    photoUrl: "https://www.cisco.com/c/dam/en/us/products/collateral/switches/nexus-9000-series-switches/nexus-9364c-h1-switch-ds.docx/_jcr_content/renditions/nexus-9364c-h1-switch-ds_0.png",
+    imageSource: "official_datasheet_image: https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/nexus-9364c-h1-switch-ds.html",
+  },
+  {
+    pattern: /lenovo.*(sd650|sd665|neptune|thinksystem)/i,
+    photoUrl: "https://pubs.lenovo.com/sd650-i-v3/img/product_soc.png",
+    imageSource: "official_docs_image: https://pubs.lenovo.com/sd650-i-v3/sd650v3_introduction",
+  },
+  {
+    pattern: /ibm.*(linuxone|z16|z17|rockhopper|emperor)/i,
+    photoUrl: "https://www.ibm.com/content/dam/worldwide-content/creative-assets/s-migr/ul/g/97/15/ibm-linuxone-4-sustainability-leadspace.png/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+    imageSource: "official_product_page: https://www.ibm.com/products/linuxone-4",
+  },
+  {
+    pattern: /oracle.*(exadata|x10m)/i,
+    photoUrl: "https://www.oracle.com/a/ocom/img/rc59alt-exadata-db-on-exascale-infrastructure.png",
+    imageSource: "official_product_page: https://www.oracle.com/engineered-systems/exadata/",
+  },
+  {
+    pattern: /huawei.*(oceanstor|dorado)/i,
+    photoUrl: "https://e.huawei.com/marketingcloud/pep/asset/2000000101/images/products/storage/all-flash-storage/dorado-8000-18000/dorado-8000-18000-list.png",
+    imageSource: "official_product_family_page: https://e.huawei.com/en/products/storage/all-flash-storage/dorado-8000-18000",
+  },
+  {
+    pattern: /hitachi.*(vsp|virtual storage platform)/i,
+    photoUrl: "https://s7d9.scene7.com/is/image/hitachivantara/storageplatform-hero-rectangular:ogimage?fmt=webp",
+    imageSource: "official_product_family_page: https://www.hitachivantara.com/en-us/products/storage-platforms/virtual-storage-platform-one",
+  },
+  {
+    pattern: /juniper.*(ptx|router)/i,
+    photoUrl: "https://www.juniper.net/content/dam/www/assets/images/us/en/products/routers/ptx-series/ptx10016/ptx10016-front.png",
+    imageSource: "official_product_family_page: https://www.juniper.net/us/en/products/routers/ptx-series/ptx10016-packet-transport-router.html",
+  },
+];
+
 function clean(value) {
   return String(value ?? "").replace(/\s+/g, " ").trim();
 }
@@ -127,6 +190,22 @@ function parseVendor(title) {
 function imageForCategory(category) {
   const match = CATEGORY_IMAGES.find(([name]) => clean(category).toLowerCase().includes(name.toLowerCase()));
   return match?.[1] || "/catalog-art/datacenter.svg";
+}
+
+function photoForProduct(source) {
+  const haystack = [
+    source.title,
+    source.manufacturer,
+    source.model,
+    source.category,
+    source.type,
+    source.platform,
+    source.characteristics,
+    source.partNumber,
+  ].map(clean).join(" ");
+  const match = PRODUCT_PHOTO_RULES.find((rule) => rule.pattern.test(haystack));
+  if (match) return { photoUrl: match.photoUrl, imageSource: match.imageSource };
+  return { photoUrl: "", imageSource: "photo_pending:no_exact_product_or_family_photo" };
 }
 
 function priceLabel(price) {
@@ -234,6 +313,7 @@ function buildProduct(source, seenSlugs) {
   const brandSlug = slugBase(source.manufacturer);
   const slug = uniqueSlug(slugBase(`${source.manufacturer}-${source.model}`), seenSlugs);
   const topPhrase = `${source.manufacturer} ${source.model}`.toLowerCase();
+  const photo = photoForProduct(source);
   const product = {
     id: source.id,
     rank: source.rank,
@@ -259,8 +339,8 @@ function buildProduct(source, seenSlugs) {
     searchSignals: `Оценочная цена: ${priceLabel(source.priceUsd)} | Категория: ${source.category}`,
     sourceUrl: "",
     verifiedDate: "2026-06-05",
-    photoUrl: imageForCategory(source.category),
-    imageSource: `local_category_art:${imageForCategory(source.category)}`,
+    photoUrl: photo.photoUrl,
+    imageSource: photo.imageSource,
     priceLabel: priceLabel(source.priceUsd),
     priceUsd: Number(source.priceUsd || 0),
   };

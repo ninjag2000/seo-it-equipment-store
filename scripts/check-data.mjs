@@ -13,7 +13,8 @@ const productSlugs = new Set(products.map((product) => product.slug));
 if (productSlugs.size !== products.length) problems.push("Product slugs are not unique");
 
 const missingPhoto = products.filter((product) => !product.photoUrl).length;
-if (missingPhoto > 0) problems.push(`${missingPhoto} products do not have photoUrl`);
+const categoryArtPhotos = products.filter((product) => /\/catalog-art\//.test(product.photoUrl || "")).length;
+if (categoryArtPhotos > 0) problems.push(`${categoryArtPhotos} products still use category SVG art as product photos`);
 
 const shortDescription = products.filter((product) => String(product.description || "").length < 220).length;
 if (shortDescription > 0) problems.push(`${shortDescription} products have short description`);
@@ -37,6 +38,7 @@ console.log(
       brands: brands.length,
       categoryBrands: categoryBrands.length,
       missingPhoto,
+      categoryArtPhotos,
       shortDescription,
       missingCharacteristics,
     },

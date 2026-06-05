@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-export default function ProductImage({ src, alt, className = "", fallback = "Фото" }) {
+export default function ProductImage({ src, alt, className = "", fallback = "Фото по запросу" }) {
   const [failed, setFailed] = useState(!src);
 
   if (failed) {

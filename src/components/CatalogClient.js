@@ -76,7 +76,7 @@ export default function CatalogClient({ products, categories, brands, initialQue
           <tbody>
             {pageItems.map((product) => (
               <tr key={product.slug}>
-                <td><ProductImage className="thumb" src={product.photoUrl} alt={product.title} fallback="Фото" /></td>
+                <td><ProductImage className="thumb" src={product.photoUrl} alt={product.title} /></td>
                 <td>
                   <strong><Link href={`/product/${product.slug}`}>{product.title}</Link></strong>
                   <div className="small muted">{product.description}</div>
